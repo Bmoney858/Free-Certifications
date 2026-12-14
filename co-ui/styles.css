@@ -314,6 +314,62 @@ a:hover {
   margin-top: 0.45rem;
 }
 
+.path-chooser {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 0 0 2rem;
+}
+
+.path-block {
+  margin: 0 0 2.5rem;
+  padding: 0 0 2rem;
+  border-bottom: 1px solid var(--line);
+  max-width: 44rem;
+  scroll-margin-top: 5rem;
+}
+
+.path-block:last-of-type {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.path-label {
+  margin: 0 0 0.35rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sage);
+}
+
+.path-block h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 2.4vw, 1.55rem);
+  letter-spacing: -0.02em;
+  margin: 0 0 0.75rem;
+  color: var(--pine);
+}
+
+.path-block > p {
+  margin: 0 0 1.15rem;
+  color: var(--muted);
+}
+
+.limit-callout {
+  margin: 0 0 0.5rem;
+  padding: 1rem 0;
+  border-top: 2px solid rgba(180, 116, 40, 0.45);
+  border-bottom: 2px solid rgba(180, 116, 40, 0.45);
+  max-width: 44rem;
+}
+
+.limit-callout p {
+  margin: 0;
+  color: var(--ink);
+  font-size: 1.02rem;
+}
+
 .steps-list {
   margin: 0 0 1.75rem;
   padding-left: 1.25rem;
