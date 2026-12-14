@@ -17,6 +17,7 @@ python3 -m http.server 8080
 - Demo-only **employer field** guidance on Path A (Legal Name, DBA, Reporting Method, Account / Unit IDs) so claimants know what those labels mean on a Discharged / separation Pending issue—real values stay in MyUI+ only
 - Educational claim overview with **fictional** sample data (status, WBA, balance, week certified, PI/hold awareness)
 - Outbound links to [MyUI+](https://cdle.colorado.gov/ui/claimants/myui), [Program Integrity (PI) holds](https://cdle.colorado.gov/ui/claimants/program-integrity-pi-holds), [ID.me guidance](https://cdle.colorado.gov/ui/claimants/start-a-claim/idme), [Connecting Colorado](https://www.connectingcolorado.gov/), [appeal rights](https://cdle.colorado.gov/ui/claimants/claimant-guide/claimant-appeal-rights), and [CDLE Unemployment](https://cdle.colorado.gov/unemployment)
+- **Other Colorado & federal benefits** — outbound-only links to [Colorado PEAK](https://peak.my.site.com/peak/s/peak-landing-page?language=en_US) / [PEAK overview](https://co.colorado.gov/colorado-peak), [SNAP (CDHS)](https://cdhs.colorado.gov/snap), [Health First Colorado apply](https://www.healthfirstcolorado.gov/apply-now/), [Colorado Works](https://cdhs.colorado.gov/colorado-works), [LEAP](https://cdhs.colorado.gov/leap), [WIC](https://www.coloradowic.gov/eligibility/apply), [CCCAP](https://cdec.colorado.gov/for-families/colorado-child-care-assistance-program-cccap-for-families), [Benefits.gov](https://www.benefits.gov/), and [SSA apply](https://www.ssa.gov/apply). This companion does **not** file applications or check eligibility.
 - Curated free certifications useful for job seekers
 
 ## What this is not
@@ -25,6 +26,7 @@ python3 -m http.server 8080
 - Not a MyUI+ login, clone, scraper, or API client
 - Does **not** collect, upload, or store SSN, driver’s license, claim credentials, or ID photos
 - **Cannot** remove pending issues, clear Program Integrity / other holds, or grant appeals — respond or appeal in MyUI+; only CDLE decides
+- **Cannot** apply for Medicaid, SNAP, cash assistance, or other state/federal benefits — use official PEAK / agency sites only
 - Not legal advice
 
 ## Privacy

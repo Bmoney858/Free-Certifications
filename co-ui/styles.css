@@ -724,6 +724,23 @@ a:hover {
   font-size: 0.98rem;
 }
 
+.cert-list span a {
+  font-family: inherit;
+  font-weight: 600;
+  font-size: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.12em;
+  color: var(--pine-mid);
+}
+
+.cert-list span a:hover {
+  color: var(--amber-deep);
+}
+
+#benefits .limit-callout {
+  margin-top: 1.75rem;
+}
+
 .site-footer {
   background: var(--pine);
   color: #d7e6df;
