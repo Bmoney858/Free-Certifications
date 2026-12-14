@@ -23,7 +23,7 @@ python3 -m http.server 8080
 - Not affiliated with the State of Colorado or CDLE
 - Not a MyUI+ login, clone, scraper, or API client
 - Does **not** collect, upload, or store SSN, driver’s license, claim credentials, or ID photos
-- Cannot clear a Program Integrity or other CDLE hold — respond in MyUI+; CDLE reviews
+- **Cannot** remove pending issues, clear Program Integrity / other holds, or grant appeals — respond or appeal in MyUI+; only CDLE decides
 - Not legal advice
 
 ## Privacy
