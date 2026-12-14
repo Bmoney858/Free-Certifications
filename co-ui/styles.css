@@ -737,6 +737,18 @@ a:hover {
   color: var(--amber-deep);
 }
 
+#benefits .benefits-group {
+  margin-top: 1.5rem;
+}
+
+#benefits .benefits-group:first-of-type {
+  margin-top: 0;
+}
+
+#benefits .benefits-group .path-subhead {
+  margin-top: 0;
+}
+
 #benefits .limit-callout {
   margin-top: 1.75rem;
 }
