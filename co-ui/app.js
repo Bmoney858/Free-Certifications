@@ -38,6 +38,7 @@
 
   bindPersistedCheckboxes(document.getElementById("weekly-checklist"));
   bindPersistedCheckboxes(document.getElementById("doc-checklist"));
+  bindPersistedCheckboxes(document.getElementById("pi-checklist"));
 
   const resetWeekly = document.getElementById("reset-weekly");
   if (resetWeekly) {
