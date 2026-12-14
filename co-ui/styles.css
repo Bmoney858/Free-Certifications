@@ -314,21 +314,6 @@ a:hover {
   margin-top: 0.45rem;
 }
 
-.steps-list {
-  margin: 0 0 1.75rem;
-  padding-left: 1.25rem;
-  color: var(--muted);
-  max-width: 44rem;
-}
-
-.steps-list li + li {
-  margin-top: 0.85rem;
-}
-
-.steps-list strong {
-  color: var(--ink);
-}
-
 .claim-banner {
   display: flex;
   flex-wrap: wrap;

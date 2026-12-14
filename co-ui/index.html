@@ -23,7 +23,7 @@
     <p>
       <strong>Unofficial companion.</strong>
       This is not the Colorado Department of Labor &amp; Employment or MyUI+.
-      File claims, request payment, and read official mail only on
+      File claims, upload documents, request payment, and read official mail only on
       <a href="https://cdle.colorado.gov/ui/claimants/myui" rel="noopener noreferrer" target="_blank">MyUI+</a>.
     </p>
   </div>
@@ -35,7 +35,6 @@
         <a href="#overview">Overview</a>
         <a href="#weekly">Weekly</a>
         <a href="#documents">Documents</a>
-        <a href="#integrity">Program Integrity</a>
         <a href="#certs">Certifications</a>
       </nav>
     </div>
@@ -116,11 +115,6 @@
           <p class="stat__note">Updates after each paid week</p>
         </article>
         <article class="stat" role="listitem">
-          <h3>Program Integrity</h3>
-          <p class="stat__value">Demo</p>
-          <p class="stat__note"><a href="#integrity">Respond in MyUI+</a> — this page cannot clear holds</p>
-        </article>
-        <article class="stat" role="listitem">
           <h3>Week last certified</h3>
           <p class="stat__value">—</p>
           <p class="stat__note">Request payment every week you are out of work</p>
@@ -174,23 +168,26 @@
 
     <section id="documents" class="section" aria-labelledby="documents-title">
       <div class="section__intro">
-        <h2 id="documents-title">Document checklist</h2>
+        <h2 id="documents-title">Documents to upload (on MyUI+ only)</h2>
         <p>
-          Labels only—nothing is uploaded or stored here. ID.me verification for MyUI+ typically needs a photo ID and your Social Security number; keep originals private.
+          Checklist labels only—this page never uploads files or stores identity data.
+          When CDLE asks for documents (identity verification, Issues &amp; Determinations, or related reviews), upload them only in official
+          <a href="https://cdle.colorado.gov/ui/claimants/myui" rel="noopener noreferrer" target="_blank">MyUI+</a>.
+          This companion cannot clear a hold or submit paperwork to CDLE for you.
         </p>
       </div>
-      <form class="checklist" id="doc-checklist">
+      <form class="checklist" id="doc-checklist" aria-label="Document prep checklist for MyUI+">
         <label class="check-row">
           <input type="checkbox" data-persist="doc-dl" />
-          <span>Driver license or state ID (photo ID)</span>
+          <span>Driver license or state ID (photo ID) — ready to upload in MyUI+</span>
         </label>
         <label class="check-row">
           <input type="checkbox" data-persist="doc-ssn" />
-          <span>Social Security card or number (do not share online except through official ID.me / MyUI+)</span>
+          <span>Social Security card or number — use only through official ID.me / MyUI+ (never paste into this page or email)</span>
         </label>
         <label class="check-row">
           <input type="checkbox" data-persist="doc-birth" />
-          <span>Birth certificate (if requested for identity verification)</span>
+          <span>Birth certificate (if MyUI+ / CDLE requests it for identity)</span>
         </label>
         <label class="check-row">
           <input type="checkbox" data-persist="doc-sep" />
@@ -198,100 +195,39 @@
         </label>
         <label class="check-row">
           <input type="checkbox" data-persist="doc-employers" />
-          <span>Employer names, addresses, dates, and pay rates for the last 18 months</span>
+          <span>Employer history for the last 18 months (names, addresses, dates, pay rates — have ready; do not enter real values here)</span>
+        </label>
+        <label class="check-row">
+          <input type="checkbox" data-persist="doc-issues" />
+          <span>Open any Pending items under MyUI+ → View and Maintain Account Information → Issues and Determinations</span>
+        </label>
+        <label class="check-row">
+          <input type="checkbox" data-persist="doc-upload-all" />
+          <span>Upload all info CDLE requested on that issue (or identity upload path) in MyUI+ — not on this site</span>
+        </label>
+        <label class="check-row">
+          <input type="checkbox" data-persist="doc-weekly" />
+          <span>Keep requesting weekly payment in MyUI+ while any review is pending</span>
         </label>
       </form>
-      <p class="section__cta-line">
-        <a class="text-link" href="https://cdle.colorado.gov/ui/claimants/start-a-claim/idme" rel="noopener noreferrer" target="_blank">ID.me verification guidance (CDLE)</a>
-      </p>
-    </section>
-
-    <section id="integrity" class="section" aria-labelledby="integrity-title">
-      <div class="section__intro">
-        <h2 id="integrity-title">Program Integrity hold — respond for review</h2>
-        <p>
-          A <strong>Program Integrity (PI)</strong> issue with status <strong>Pending</strong> (or a monetary determination on <strong>Hold</strong>) means CDLE is verifying identity / claim legitimacy. This companion cannot remove or approve that hold—only you can respond in official MyUI+, then CDLE reviews.
-        </p>
-      </div>
-
-      <ol class="steps-list">
-        <li>
-          <strong>Open the issue in MyUI+.</strong>
-          Log in → <em>View and Maintain Account Information</em> → <em>Issues and Determinations</em> → click the Program Integrity issue ID (and any other Pending issue, such as a separation/discharge review).
-        </li>
-        <li>
-          <strong>Upload what CDLE asked for.</strong>
-          Prefer uploading through that issue link in MyUI+. Typical asks: photo ID, proof of identity, and any fact-finding questionnaire. Do not email SSN or ID photos to unofficial addresses.
-        </li>
-        <li>
-          <strong>Keep requesting payment every week</strong> while the hold is pending. CDLE states payments can be delayed if weekly requests stop—even during a PI hold.
-        </li>
-        <li>
-          <strong>Wait for CDLE’s determination.</strong>
-          “Pending” is not a denial. After review, the issue may be approved (cleared) or you may receive a mailed determination you can appeal.
-        </li>
-        <li>
-          <strong>If locked out of Issues and Determinations,</strong>
-          use CDLE’s identity-document upload path on their site and call
-          <a href="tel:3033189000">303-318-9000</a>
-          or toll-free
-          <a href="tel:18003885515">1-800-388-5515</a>
-          (Mon–Fri 8 a.m.–4 p.m.) to start unlocking the claim.
-        </li>
-        <li>
-          <strong>If you disagree with a final determination,</strong>
-          appeal in MyUI+ under Issues and Determinations within <strong>20 calendar days</strong> of the mail date (next business day if day 20 is a weekend/holiday). Keep certifying weekly during an appeal.
-        </li>
-      </ol>
-
-      <form class="checklist" id="pi-checklist" aria-label="Program Integrity response checklist">
-        <label class="check-row">
-          <input type="checkbox" data-persist="pi-open-issue" />
-          <span>Opened the Program Integrity issue in MyUI+ Issues and Determinations</span>
-        </label>
-        <label class="check-row">
-          <input type="checkbox" data-persist="pi-upload" />
-          <span>Uploaded all requested identity / fact-finding documents via MyUI+</span>
-        </label>
-        <label class="check-row">
-          <input type="checkbox" data-persist="pi-other-pending" />
-          <span>Responded to any other Pending eligibility issues (e.g. separation)</span>
-        </label>
-        <label class="check-row">
-          <input type="checkbox" data-persist="pi-weekly" />
-          <span>Continuing weekly payment requests while the hold is Pending</span>
-        </label>
-        <label class="check-row">
-          <input type="checkbox" data-persist="pi-watch" />
-          <span>Watching MyUI+ for status change (Pending → determination / cleared)</span>
-        </label>
-      </form>
-
       <div class="hero__actions">
         <a
           class="btn btn--primary"
           href="https://cdle.colorado.gov/ui/claimants/myui"
           rel="noopener noreferrer"
           target="_blank"
-        >Open MyUI+ (Issues &amp; Determinations)</a>
+        >Open MyUI+ to upload</a>
         <a
           class="btn btn--ghost"
           href="https://cdle.colorado.gov/ui/claimants/program-integrity-pi-holds"
           rel="noopener noreferrer"
           target="_blank"
-        >CDLE Program Integrity holds guide</a>
+        >CDLE PI holds info</a>
       </div>
-
-      <ul class="plain-list" style="margin-top: 1.5rem">
-        <li>Allow pop-ups for MyUI+ so issue forms can open.</li>
-        <li>CDLE staff will never ask for your ID.me password.</li>
-        <li>MyUI+ automated help: 303-813-2800 · toll-free 1-888-550-2800.</li>
-        <li>PI hold / unlock line (CDLE): 303-318-9000 · toll-free 1-800-388-5515.</li>
-      </ul>
       <p class="section__cta-line">
-        <a class="text-link" href="https://cdle.colorado.gov/ui/claimants/claimant-guide/claimant-appeal-rights" rel="noopener noreferrer" target="_blank">Claimant appeal rights</a>
+        <a class="text-link" href="https://cdle.colorado.gov/ui/claimants/start-a-claim/idme" rel="noopener noreferrer" target="_blank">ID.me verification guidance (CDLE)</a>
         ·
-        <a class="text-link" href="https://cdle.colorado.gov/ui/claimants/claimant-guide/quick-reference-guide" rel="noopener noreferrer" target="_blank">Quick reference</a>
+        <a class="text-link" href="https://cdle.colorado.gov/ui/claimants/claimant-guide/claimant-appeal-rights" rel="noopener noreferrer" target="_blank">Appeal rights</a>
       </p>
     </section>
 

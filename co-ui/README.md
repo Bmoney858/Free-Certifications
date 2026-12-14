@@ -12,17 +12,17 @@ python3 -m http.server 8080
 ## What this is
 
 - Weekly certification checklist (browser `localStorage` only)
-- Document prep checklist (labels only — no uploads)
-- **Program Integrity hold** response guide (official MyUI+ / CDLE steps — cannot clear holds here)
+- Document / “upload all info” prep checklist (labels only — uploads happen only on official MyUI+)
 - Educational mock claim overview with **fictional** sample data
-- Links to official [MyUI+](https://cdle.colorado.gov/ui/claimants/myui), [PI holds](https://cdle.colorado.gov/ui/claimants/program-integrity-pi-holds), and [CDLE Unemployment](https://cdle.colorado.gov/unemployment)
+- Outbound links to [MyUI+](https://cdle.colorado.gov/ui/claimants/myui), [CDLE PI holds info](https://cdle.colorado.gov/ui/claimants/program-integrity-pi-holds), and [CDLE Unemployment](https://cdle.colorado.gov/unemployment)
 - Curated free certifications useful for job seekers
 
 ## What this is not
 
 - Not affiliated with the State of Colorado or CDLE
 - Not a MyUI+ login, clone, scraper, or API client
-- Does **not** collect or store SSN, driver’s license, claim credentials, or uploaded ID photos
+- Does **not** collect, upload, or store SSN, driver’s license, claim credentials, or ID photos
+- Cannot clear a Program Integrity or other CDLE hold — respond in MyUI+; CDLE reviews
 - Not legal advice
 
 ## Privacy
