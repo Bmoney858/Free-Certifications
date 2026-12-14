@@ -122,9 +122,9 @@
           <p class="stat__note">Updates after each paid week</p>
         </article>
         <article class="stat" role="listitem">
-          <h3>Program Integrity</h3>
-          <p class="stat__value">Demo</p>
-          <p class="stat__note"><a href="#paths">Respond in MyUI+</a> — this page cannot clear holds</p>
+          <h3>Eligibility issues</h3>
+          <p class="stat__value"><span class="pill pill--warn">Pending (sample)</span></p>
+          <p class="stat__note"><a href="#paths">Respond in MyUI+</a> — can coexist with Active claim</p>
         </article>
         <article class="stat" role="listitem">
           <h3>Week last certified</h3>
@@ -132,8 +132,38 @@
           <p class="stat__note">Request payment every week you are out of work</p>
         </article>
       </div>
+
+      <div class="status-glossary" aria-labelledby="status-glossary-title">
+        <h3 id="status-glossary-title">Pending issues vs Active claim</h3>
+        <p>
+          In MyUI+, <strong>Active</strong> (Monetary Determination) and <strong>Pending</strong> (Determination of Eligibility)
+          are different columns. An Active claim can still have Pending issues—and sometimes a monetary line on
+          <strong>Hold</strong>. Keep weekly certifications while you work Pending items.
+        </p>
+        <dl>
+          <div>
+            <dt>Active</dt>
+            <dd>Current monetary determination / claim year is open. Still request payment each week.</dd>
+          </div>
+          <div>
+            <dt>Pending</dt>
+            <dd>An eligibility issue (e.g. Program Integrity, separation) awaits your response or CDLE review—not a final denial.</dd>
+          </div>
+          <div>
+            <dt>Hold</dt>
+            <dd>Payment on a monetary determination may be blocked until identity/integrity (or other) review finishes.</dd>
+          </div>
+          <div>
+            <dt>Inactive</dt>
+            <dd>Older or closed monetary period—usually not the current benefit year you certify against.</dd>
+          </div>
+        </dl>
+      </div>
+
       <p class="section__cta-line">
         <a class="text-link" href="https://cdle.colorado.gov/ui/claimants/myui" rel="noopener noreferrer" target="_blank">View your real claim on MyUI+</a>
+        ·
+        <a class="text-link" href="#path-a">Path A — clear Pending while Active</a>
       </p>
     </section>
 
@@ -245,26 +275,27 @@
 
     <section id="paths" class="section" aria-labelledby="paths-title">
       <div class="section__intro">
-        <h2 id="paths-title">Pending issues or a mailed determination?</h2>
+        <h2 id="paths-title">Pending issues / Active claim — what to do</h2>
         <p>
-          Choose the path that matches what you see in MyUI+.
-          <strong>This companion cannot remove pending issues, clear a hold, or grant an appeal</strong>
-          — only CDLE can, after you respond or appeal in official MyUI+.
+          If Monetary Determination shows <strong>Active</strong> and Determination of Eligibility still shows
+          <strong>Pending</strong>, use Path A now. If a determination was already mailed and you disagree, use Path B.
+          <strong>This companion cannot remove Pending issues, clear a Hold, or grant an appeal</strong>
+          — only CDLE can, after you act in official MyUI+.
         </p>
       </div>
 
       <p class="path-chooser" role="navigation" aria-label="Choose your path">
-        <a class="btn btn--primary" href="#path-a">Path A — Pending issues still open</a>
+        <a class="btn btn--primary" href="#path-a">Path A — Active + Pending issues</a>
         <a class="btn btn--ghost" href="#path-b">Path B — Determination mailed / disagree</a>
       </p>
 
       <article id="path-a" class="path-block" aria-labelledby="path-a-title">
         <p class="path-label">Path A</p>
-        <h3 id="path-a-title">Pending issues still open</h3>
+        <h3 id="path-a-title">Active claim with Pending issues</h3>
         <p>
-          If Issues &amp; Determinations shows one or more items with status <strong>Pending</strong>
-          (including <strong>Program Integrity</strong>, separation/discharge, or other eligibility reviews),
-          respond and upload in MyUI+. “Pending” is not a denial—CDLE clears after review.
+          Common pattern: claim status <strong>Active</strong>, while Issues &amp; Determinations lists items as
+          <strong>Pending</strong> (Program Integrity, separation/discharge, etc.). Respond and upload in MyUI+.
+          “Pending” is not a denial—CDLE clears after review. Keep requesting payment every week while Active.
         </p>
 
         <ol class="steps-list">
