@@ -5,6 +5,8 @@
 
 A curated list of **free courses with certifications**. Don't forget to star ⭐ this repository.
 
+🏔️ **Colorado Unemployment Insurance companion** — Unofficial claimant helper (weekly checklist, document prep, job-seeker certs) at [`co-ui/`](co-ui/). Real claim actions stay on official [MyUI+](https://cdle.colorado.gov/ui/claimants/myui).
+
 <!-- The offers on top of the table are time-limited and will expire soon. So, hurry up and grab them first! -->
 
 🌐 **Website Launch Alert** 🌐
@@ -33,6 +35,7 @@ Check them out and take advantage of amazing free resources!
 
 ## Table of Contents
 
+- [CO UI Companion](co-ui/) (Colorado Unemployment Insurance helper)
 - [General](#general)
 - [Security](#security)
 - [Databases](#databases)

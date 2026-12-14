@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CO UI Companion — Colorado Unemployment Insurance helper</title>
+  <meta
+    name="description"
+    content="Unofficial Colorado Unemployment Insurance companion: weekly certification checklist, document prep, and job-seeker free certifications. Real claim actions happen on official MyUI+."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="site-banner" role="status">
+    <p>
+      <strong>Unofficial companion.</strong>
+      This is not the Colorado Department of Labor &amp; Employment or MyUI+.
+      File claims, request payment, and read official mail only on
+      <a href="https://cdle.colorado.gov/ui/claimants/myui" rel="noopener noreferrer" target="_blank">MyUI+</a>.
+    </p>
+  </div>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="#top">CO UI Companion</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#overview">Overview</a>
+        <a href="#weekly">Weekly</a>
+        <a href="#documents">Documents</a>
+        <a href="#certs">Certifications</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero" aria-labelledby="hero-title">
+      <div class="hero__atmosphere" aria-hidden="true">
+        <svg class="hero__ridgeline" viewBox="0 0 1440 320" preserveAspectRatio="none">
+          <path d="M0 220 L180 140 L320 200 L480 90 L640 170 L820 60 L980 150 L1160 80 L1320 160 L1440 110 L1440 320 L0 320 Z" />
+          <path class="hero__ridgeline--far" d="M0 250 L220 190 L400 230 L560 160 L760 210 L960 140 L1180 200 L1440 170 L1440 320 L0 320 Z" />
+        </svg>
+      </div>
+      <div class="hero__content">
+        <p class="brand-mark">CO UI Companion</p>
+        <h1 id="hero-title">Stay on top of your Colorado UI claim</h1>
+        <p class="hero__lede">
+          A private checklist and walkthrough for weekly certifications, documents, and job-seeker training—while every real action stays on official MyUI+.
+        </p>
+        <div class="hero__actions">
+          <a
+            class="btn btn--primary"
+            href="https://cdle.colorado.gov/ui/claimants/myui"
+            rel="noopener noreferrer"
+            target="_blank"
+          >Open MyUI+</a>
+          <a class="btn btn--ghost" href="#weekly">Weekly checklist</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="section section--narrow" aria-labelledby="how-title">
+      <h2 id="how-title">How this works</h2>
+      <p>
+        CDLE’s MyUI+ is the only place to manage your claim. This page helps you prepare: what to report each week, which documents to have ready, and where to find free certifications while you look for work.
+      </p>
+      <ul class="plain-list">
+        <li>No login here — we never ask for ID.me, SSN, or MyUI credentials.</li>
+        <li>Demo claim data below is fictional sample content for layout only.</li>
+        <li>Official help starts at <a href="https://cdle.colorado.gov/unemployment" rel="noopener noreferrer" target="_blank">cdle.colorado.gov/unemployment</a>.</li>
+      </ul>
+    </section>
+
+    <section id="overview" class="section" aria-labelledby="overview-title">
+      <div class="section__intro">
+        <h2 id="overview-title">Mock claim overview</h2>
+        <p>Sample layout of concepts you may see in MyUI+. Figures are fake and not your account.</p>
+      </div>
+      <div class="claim-banner" aria-label="Demo claim summary">
+        <div>
+          <span class="eyebrow">Demo claimant</span>
+          <p class="claim-banner__name">Alex Example</p>
+        </div>
+        <dl class="claim-banner__meta">
+          <div>
+            <dt>Claim ID</dt>
+            <dd>DEMO-2026-00</dd>
+          </div>
+          <div>
+            <dt>Status</dt>
+            <dd><span class="pill">Active (sample)</span></dd>
+          </div>
+          <div>
+            <dt>Program</dt>
+            <dd>Standard UI</dd>
+          </div>
+        </dl>
+      </div>
+      <div class="stat-grid" role="list">
+        <article class="stat" role="listitem">
+          <h3>Weekly benefit</h3>
+          <p class="stat__value">$000</p>
+          <p class="stat__note">Sample only — check MyUI+ for yours</p>
+        </article>
+        <article class="stat" role="listitem">
+          <h3>Remaining balance</h3>
+          <p class="stat__value">$0,000</p>
+          <p class="stat__note">Updates after each paid week</p>
+        </article>
+        <article class="stat" role="listitem">
+          <h3>Pending issues</h3>
+          <p class="stat__value">—</p>
+          <p class="stat__note">Resolve these in MyUI+ correspondence</p>
+        </article>
+        <article class="stat" role="listitem">
+          <h3>Week last certified</h3>
+          <p class="stat__value">—</p>
+          <p class="stat__note">Request payment every week you are out of work</p>
+        </article>
+      </div>
+      <p class="section__cta-line">
+        <a class="text-link" href="https://cdle.colorado.gov/ui/claimants/myui" rel="noopener noreferrer" target="_blank">View your real claim on MyUI+</a>
+      </p>
+    </section>
+
+    <section id="weekly" class="section section--tint" aria-labelledby="weekly-title">
+      <div class="section__intro">
+        <h2 id="weekly-title">Weekly certification checklist</h2>
+        <p>
+          You must request benefit payment each week you are unemployed. CDLE notes claims can take several weeks to process—keep certifying anyway.
+          Progress is stored only in this browser.
+        </p>
+      </div>
+      <form class="checklist" id="weekly-checklist" aria-describedby="weekly-title">
+        <label class="check-row">
+          <input type="checkbox" name="able" data-persist="weekly-able" />
+          <span>I was able and available to work this week</span>
+        </label>
+        <label class="check-row">
+          <input type="checkbox" name="income" data-persist="weekly-income" />
+          <span>I am ready to report any income and hours worked</span>
+        </label>
+        <label class="check-row">
+          <input type="checkbox" name="search" data-persist="weekly-search" />
+          <span>I logged my work-search activities for the week</span>
+        </label>
+        <label class="check-row">
+          <input type="checkbox" name="connecting" data-persist="weekly-connecting" />
+          <span>I registered / stay current on <a href="https://www.connectingcolorado.gov/" rel="noopener noreferrer" target="_blank">ConnectingColorado.gov</a> (required within seven days of filing)</span>
+        </label>
+        <label class="check-row">
+          <input type="checkbox" name="request" data-persist="weekly-request" />
+          <span>I will submit the weekly payment request in MyUI+</span>
+        </label>
+      </form>
+      <div class="hero__actions">
+        <a
+          class="btn btn--primary"
+          href="https://cdle.colorado.gov/ui/claimants/myui"
+          rel="noopener noreferrer"
+          target="_blank"
+        >Start weekly certification on MyUI+</a>
+        <button type="button" class="btn btn--ghost" id="reset-weekly">Reset checklist</button>
+      </div>
+    </section>
+
+    <section id="documents" class="section" aria-labelledby="documents-title">
+      <div class="section__intro">
+        <h2 id="documents-title">Document checklist</h2>
+        <p>
+          Labels only—nothing is uploaded or stored here. ID.me verification for MyUI+ typically needs a photo ID and your Social Security number; keep originals private.
+        </p>
+      </div>
+      <form class="checklist" id="doc-checklist">
+        <label class="check-row">
+          <input type="checkbox" data-persist="doc-dl" />
+          <span>Driver license or state ID (photo ID)</span>
+        </label>
+        <label class="check-row">
+          <input type="checkbox" data-persist="doc-ssn" />
+          <span>Social Security card or number (do not share online except through official ID.me / MyUI+)</span>
+        </label>
+        <label class="check-row">
+          <input type="checkbox" data-persist="doc-birth" />
+          <span>Birth certificate (if requested for identity verification)</span>
+        </label>
+        <label class="check-row">
+          <input type="checkbox" data-persist="doc-sep" />
+          <span>Separation / layoff documents or final pay stubs</span>
+        </label>
+        <label class="check-row">
+          <input type="checkbox" data-persist="doc-employers" />
+          <span>Employer names, addresses, dates, and pay rates for the last 18 months</span>
+        </label>
+      </form>
+      <p class="section__cta-line">
+        <a class="text-link" href="https://cdle.colorado.gov/ui/claimants/start-a-claim/idme" rel="noopener noreferrer" target="_blank">ID.me verification guidance (CDLE)</a>
+      </p>
+    </section>
+
+    <section id="tips" class="section section--narrow" aria-labelledby="tips-title">
+      <h2 id="tips-title">Pending issues &amp; correspondence</h2>
+      <p>
+        If MyUI+ shows pending issues or new correspondence, open them in the official portal and respond by the deadline. This companion is not legal advice and cannot clear issues for you.
+      </p>
+      <ul class="plain-list">
+        <li>Allow pop-ups for MyUI+ so correspondence and forms can open.</li>
+        <li>CDLE staff will never ask for your ID.me password.</li>
+        <li>MyUI+ help line (from CDLE): 303-813-2800 or toll-free 1-888-550-2800.</li>
+      </ul>
+      <p class="section__cta-line">
+        <a class="text-link" href="https://cdle.colorado.gov/ui/claimants/myui" rel="noopener noreferrer" target="_blank">Open MyUI+ inbox / correspondence</a>
+        ·
+        <a class="text-link" href="https://cdle.colorado.gov/ui/claimants/claimant-guide/quick-reference-guide" rel="noopener noreferrer" target="_blank">Claimant quick reference</a>
+      </p>
+    </section>
+
+    <section id="certs" class="section section--tint" aria-labelledby="certs-title">
+      <div class="section__intro">
+        <h2 id="certs-title">Free certifications for job seekers</h2>
+        <p>
+          Training while you search. Highlighted from this repo’s curated free-certification list—especially programs aimed at unemployed or underemployed learners.
+        </p>
+      </div>
+      <ul class="cert-list">
+        <li>
+          <a href="https://aws.amazon.com/training/restart/" rel="noopener noreferrer" target="_blank">AWS re/Start</a>
+          <span>Full-time cloud training for unemployed and underemployed individuals</span>
+        </li>
+        <li>
+          <a href="https://www.freecodecamp.org/" rel="noopener noreferrer" target="_blank">freeCodeCamp</a>
+          <span>Web, JS, data, and more with free certifications</span>
+        </li>
+        <li>
+          <a href="https://cognitiveclass.ai/" rel="noopener noreferrer" target="_blank">IBM Cognitive Class</a>
+          <span>AI and data courses with badges</span>
+        </li>
+        <li>
+          <a href="https://training.linuxfoundation.org/resources/?_sft_content_type=free-course" rel="noopener noreferrer" target="_blank">Linux Foundation free courses</a>
+          <span>Free courses with finishing exams &amp; confirmations</span>
+        </li>
+        <li>
+          <a href="https://analytics.google.com/analytics/academy/" rel="noopener noreferrer" target="_blank">Google Analytics Academy</a>
+          <span>Free analytics courses with certificates</span>
+        </li>
+      </ul>
+      <p class="section__cta-line">
+        Full list in the repository
+        <a class="text-link" href="../README.md">README.md</a>
+        or on
+        <a class="text-link" href="https://free-certifications.com/" rel="noopener noreferrer" target="_blank">free-certifications.com</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>CO UI Companion</strong> — unofficial, community-built helper for Colorado Unemployment Insurance claimants.</p>
+    <p>
+      Official:
+      <a href="https://cdle.colorado.gov/unemployment" rel="noopener noreferrer" target="_blank">CDLE Unemployment</a>
+      ·
+      <a href="https://cdle.colorado.gov/ui/claimants/myui" rel="noopener noreferrer" target="_blank">MyUI+</a>
+      ·
+      <a href="https://www.connectingcolorado.gov/" rel="noopener noreferrer" target="_blank">Connecting Colorado</a>
+    </p>
+    <p class="site-footer__fine">
+      Not affiliated with the State of Colorado. Do not enter real SSN, driver’s license, or claim credentials on this page.
+      MIT-licensed alongside the Free-Certifications repository.
+    </p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

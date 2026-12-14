@@ -1,0 +1,29 @@
+# CO UI Companion
+
+Unofficial **Colorado Unemployment Insurance** helper page for claimants.
+
+Open [`index.html`](index.html) in a browser, or from the repo root:
+
+```bash
+python3 -m http.server 8080
+# then visit http://localhost:8080/co-ui/
+```
+
+## What this is
+
+- Weekly certification checklist (browser `localStorage` only)
+- Document prep checklist (labels only — no uploads)
+- Educational mock claim overview with **fictional** sample data
+- Links to official [MyUI+](https://cdle.colorado.gov/ui/claimants/myui) and [CDLE Unemployment](https://cdle.colorado.gov/unemployment)
+- Curated free certifications useful for job seekers
+
+## What this is not
+
+- Not affiliated with the State of Colorado or CDLE
+- Not a MyUI+ login, clone, scraper, or API client
+- Does **not** collect or store SSN, driver’s license, claim credentials, or uploaded ID photos
+- Not legal advice
+
+## Privacy
+
+Never commit real personal claim data or identity documents into this repository. Demo fields use obvious placeholders (e.g. Alex Example / `DEMO-2026-00`).
