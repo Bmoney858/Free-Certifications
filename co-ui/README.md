@@ -14,6 +14,7 @@ python3 -m http.server 8080
 - Weekly certification checklist (browser `localStorage` only)
 - Document / “upload all info” prep checklist (labels only — uploads happen only on official MyUI+)
 - **Pending vs Active** status glossary plus two-path guide (Active + dual Pending such as Program Integrity + Discharged → respond/upload or post-upload follow-up in MyUI+; mailed determination → appeal — cannot clear/grant here)
+- Demo-only **employer field** guidance on Path A (Legal Name, DBA, Reporting Method, Account / Unit IDs) so claimants know what those labels mean on a Discharged / separation Pending issue—real values stay in MyUI+ only
 - Educational claim overview with **fictional** sample data (status, WBA, balance, week certified, PI/hold awareness)
 - Outbound links to [MyUI+](https://cdle.colorado.gov/ui/claimants/myui), [Program Integrity (PI) holds](https://cdle.colorado.gov/ui/claimants/program-integrity-pi-holds), [ID.me guidance](https://cdle.colorado.gov/ui/claimants/start-a-claim/idme), [Connecting Colorado](https://www.connectingcolorado.gov/), [appeal rights](https://cdle.colorado.gov/ui/claimants/claimant-guide/claimant-appeal-rights), and [CDLE Unemployment](https://cdle.colorado.gov/unemployment)
 - Curated free certifications useful for job seekers
@@ -28,4 +29,4 @@ python3 -m http.server 8080
 
 ## Privacy
 
-Never commit real personal claim data or identity documents into this repository. Demo fields use obvious placeholders (e.g. Alex Example / `DEMO-2026-00`).
+Never commit real personal claim data, employer legal names, DBAs, Employer Account / Unit IDs, or identity documents into this repository. Demo fields use obvious placeholders (e.g. Alex Example / `DEMO-2026-00`; employer Example Staffing Partners LLC / `DEMO-EMP-0000`).

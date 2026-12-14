@@ -447,6 +447,87 @@ a:hover {
   }
 }
 
+.employer-demo {
+  margin: 1.25rem 0 0;
+  padding: 1.1rem 0 0;
+  border-top: 1px dashed var(--line);
+}
+
+.employer-demo h4 {
+  margin: 0 0 0.45rem;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  letter-spacing: -0.02em;
+  color: var(--pine);
+}
+
+.employer-demo__lede {
+  margin: 0 0 1rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.employer-demo__meta {
+  display: grid;
+  gap: 0.75rem 1.5rem;
+  margin: 0;
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+}
+
+.employer-demo__meta dt {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+
+.employer-demo__meta dd {
+  margin: 0.2rem 0 0;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.employer-fields-guide {
+  margin: 0 0 1.75rem;
+  max-width: 44rem;
+}
+
+.employer-fields-guide h4 {
+  margin: 0 0 0.65rem;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  letter-spacing: -0.01em;
+  color: var(--pine);
+}
+
+.employer-fields-guide > p {
+  margin: 0 0 1rem;
+  color: var(--muted);
+}
+
+.employer-fields-guide dl {
+  margin: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.employer-fields-guide dt {
+  font-weight: 700;
+  color: var(--pine);
+}
+
+.employer-fields-guide dd {
+  margin: 0.15rem 0 0;
+  color: var(--muted);
+}
+
+.employer-fields-guide code {
+  font-size: 0.92em;
+  padding: 0.05rem 0.35rem;
+  background: rgba(61, 107, 92, 0.1);
+  border-radius: 4px;
+}
+
 .claim-banner {
   display: flex;
   flex-wrap: wrap;

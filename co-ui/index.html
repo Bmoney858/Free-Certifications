@@ -236,6 +236,10 @@
           <span>Separation / layoff documents or final pay stubs</span>
         </label>
         <label class="check-row">
+          <input type="checkbox" data-persist="doc-employer-fields" />
+          <span>On any Discharged / separation Pending issue, noted Legal Name, DBA, Reporting Method, and Employer Account / Unit IDs in MyUI+ (demo labels only on this page—do not type real IDs here)</span>
+        </label>
+        <label class="check-row">
           <input type="checkbox" data-persist="doc-employers" />
           <span>Employer history for the last 18 months (names, addresses, dates, pay rates — have ready; do not enter real values here)</span>
         </label>
@@ -314,6 +318,70 @@
               <span class="pending-rows__hint">Job-separation / discharge fact-finding — separate from PI</span>
             </li>
           </ul>
+
+          <aside class="employer-demo" aria-labelledby="employer-demo-title">
+            <p class="eyebrow">Demo employer on Discharged issue</p>
+            <h4 id="employer-demo-title">Example Staffing Partners LLC</h4>
+            <p class="employer-demo__lede">
+              Fictional sample only—shows fields claimants often see when a Discharged / separation Pending
+              issue names the separating employer. Confirm the real values in MyUI+; never enter them here.
+            </p>
+            <dl class="employer-demo__meta">
+              <div>
+                <dt>Legal Name</dt>
+                <dd>Example Staffing Partners LLC</dd>
+              </div>
+              <div>
+                <dt>Doing Business As (DBA)</dt>
+                <dd>Sample Retail Co</dd>
+              </div>
+              <div>
+                <dt>Reporting Method</dt>
+                <dd>Contributory (sample)</dd>
+              </div>
+              <div>
+                <dt>Employer Account ID</dt>
+                <dd>DEMO-EMP-0000</dd>
+              </div>
+              <div>
+                <dt>Employer Unit ID</dt>
+                <dd>0</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+
+        <div class="employer-fields-guide" aria-labelledby="employer-fields-title">
+          <h4 id="employer-fields-title">Employer fields on a Discharged / separation issue</h4>
+          <p>
+            MyUI+ may show Legal Name, DBA, Reporting Method, Employer Account ID, and Employer Unit ID so CDLE
+            and the parties know <em>which</em> separating employer the fact-finding is about. These labels identify
+            the employer for the Pending issue—they are not a determination by themselves. Respond, upload separation
+            paperwork, and correct mismatches <strong>only in official MyUI+</strong>. This companion never stores real
+            employer IDs or clears Pending.
+          </p>
+          <dl>
+            <div>
+              <dt>Legal Name</dt>
+              <dd>Registered employer name on the UI account (may differ from the store or brand you worked under).</dd>
+            </div>
+            <div>
+              <dt>Doing Business As (DBA)</dt>
+              <dd>Trade name customers see—useful when the legal entity and everyday brand differ.</dd>
+            </div>
+            <div>
+              <dt>Reporting Method</dt>
+              <dd>How the employer reports wages to UI (e.g. Contributory). Context for CDLE—not something you change here.</dd>
+            </div>
+            <div>
+              <dt>Employer Account ID</dt>
+              <dd>CDLE’s employer account number for that business. Check it matches the job you left; reply in MyUI+ if wrong.</dd>
+            </div>
+            <div>
+              <dt>Employer Unit ID</dt>
+              <dd>Unit / location code under that account (often <code>0</code> when there is a single unit).</dd>
+            </div>
+          </dl>
         </div>
 
         <ol class="steps-list">
@@ -321,6 +389,11 @@
             <strong>Open Issues &amp; Determinations in MyUI+.</strong>
             Log in → <em>View and Maintain Account Information</em> → <em>Issues and Determinations</em>
             → open <em>each</em> Pending row (Program Integrity, Discharged/separation, and any others).
+          </li>
+          <li>
+            <strong>On the Discharged / separation issue,</strong> confirm the Legal Name and DBA match the employer
+            you separated from. If the wrong employer is listed, note that in your MyUI+ response—do not paste real
+            account numbers into this companion.
           </li>
           <li>
             <strong>If you still need to upload:</strong> respond and upload what CDLE asked for on each Pending issue
@@ -365,6 +438,10 @@
             <span>Opened the Discharged / separation Pending issue in MyUI+</span>
           </label>
           <label class="check-row">
+            <input type="checkbox" data-persist="pi-confirm-employer" />
+            <span>Confirmed the Discharged issue shows the correct employer (legal name / DBA) in MyUI+</span>
+          </label>
+          <label class="check-row">
             <input type="checkbox" data-persist="pi-upload" />
             <span>Uploaded all requested documents via MyUI+ <em>or</em> confirmed prior uploads already show as submitted</span>
           </label>
@@ -387,6 +464,10 @@
           <label class="check-row">
             <input type="checkbox" data-persist="fu-confirm-submit" />
             <span>Confirmed each upload/response shows as submitted on both Pending issues (PI + Discharged)</span>
+          </label>
+          <label class="check-row">
+            <input type="checkbox" data-persist="fu-confirm-employer" />
+            <span>Confirmed the Discharged issue shows the correct employer (legal name / DBA) in MyUI+</span>
           </label>
           <label class="check-row">
             <input type="checkbox" data-persist="fu-inbox" />
