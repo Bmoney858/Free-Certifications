@@ -258,6 +258,7 @@ a:hover {
   max-width: var(--max);
   margin: 0 auto;
   padding: 4rem 1.25rem;
+  scroll-margin-top: 6.5rem;
 }
 
 .section--narrow {
