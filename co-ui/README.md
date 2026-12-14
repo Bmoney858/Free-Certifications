@@ -13,7 +13,7 @@ python3 -m http.server 8080
 
 - Weekly certification checklist (browser `localStorage` only)
 - Document / “upload all info” prep checklist (labels only — uploads happen only on official MyUI+)
-- **Pending vs Active** status glossary plus two-path guide (Active+Pending → respond in MyUI+; mailed determination → appeal — cannot clear/grant here)
+- **Pending vs Active** status glossary plus two-path guide (Active + dual Pending such as Program Integrity + Discharged → respond/upload or post-upload follow-up in MyUI+; mailed determination → appeal — cannot clear/grant here)
 - Educational claim overview with **fictional** sample data (status, WBA, balance, week certified, PI/hold awareness)
 - Outbound links to [MyUI+](https://cdle.colorado.gov/ui/claimants/myui), [Program Integrity (PI) holds](https://cdle.colorado.gov/ui/claimants/program-integrity-pi-holds), [ID.me guidance](https://cdle.colorado.gov/ui/claimants/start-a-claim/idme), [Connecting Colorado](https://www.connectingcolorado.gov/), [appeal rights](https://cdle.colorado.gov/ui/claimants/claimant-guide/claimant-appeal-rights), and [CDLE Unemployment](https://cdle.colorado.gov/unemployment)
 - Curated free certifications useful for job seekers

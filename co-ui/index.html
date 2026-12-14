@@ -293,61 +293,116 @@
         <p class="path-label">Path A</p>
         <h3 id="path-a-title">Active claim with Pending issues</h3>
         <p>
-          Common pattern: claim status <strong>Active</strong>, while Issues &amp; Determinations lists items as
-          <strong>Pending</strong> (Program Integrity, separation/discharge, etc.). Respond and upload in MyUI+.
+          Common pattern: claim status <strong>Active</strong>, while Issues &amp; Determinations lists more than one
+          item as <strong>Pending</strong>—often <strong>Program Integrity</strong> and a
+          <strong>Discharged / separation</strong> issue at the same time. Respond and upload in MyUI+ for each row.
           “Pending” is not a denial—CDLE clears after review. Keep requesting payment every week while Active.
+          Labels below are <strong>demo examples only</strong> (not a real claim).
         </p>
+
+        <div class="pending-rows" aria-labelledby="pending-rows-title">
+          <h4 id="pending-rows-title">Demo: two Pending issues at once</h4>
+          <ul class="pending-rows__list" role="list">
+            <li>
+              <span class="pending-rows__name">Program Integrity</span>
+              <span class="pill pill--warn">Pending (sample)</span>
+              <span class="pending-rows__hint">Identity / integrity review — may also show a monetary Hold</span>
+            </li>
+            <li>
+              <span class="pending-rows__name">Discharged (separation)</span>
+              <span class="pill pill--warn">Pending (sample)</span>
+              <span class="pending-rows__hint">Job-separation / discharge fact-finding — separate from PI</span>
+            </li>
+          </ul>
+        </div>
 
         <ol class="steps-list">
           <li>
             <strong>Open Issues &amp; Determinations in MyUI+.</strong>
             Log in → <em>View and Maintain Account Information</em> → <em>Issues and Determinations</em>
-            → open each Pending issue (Program Integrity, separation, and any others listed).
+            → open <em>each</em> Pending row (Program Integrity, Discharged/separation, and any others).
           </li>
           <li>
-            <strong>Respond and upload what CDLE asked for</strong> on each Pending issue.
-            Prefer the issue link in MyUI+. Typical asks: photo ID, identity proof, fact-finding answers,
-            or separation paperwork. Do not email SSN or ID photos to unofficial addresses.
+            <strong>If you still need to upload:</strong> respond and upload what CDLE asked for on each Pending issue
+            (photo ID, identity proof, fact-finding answers, separation paperwork). Prefer the issue link in MyUI+.
+            Do not email SSN or ID photos to unofficial addresses.
           </li>
           <li>
-            <strong>Keep requesting payment every week</strong> while anything is Pending.
+            <strong>If you already uploaded everything:</strong> skip re-uploading. Confirm each submission shows as
+            received, then use the post-upload follow-up below. Uploading alone does not clear Pending or Hold—
+            only CDLE review does.
+          </li>
+          <li>
+            <strong>Check MyUI+ Inbox</strong> (after login via the official MyUI+ entry page) for staff messages,
+            document requests, or notices about either Pending issue. This companion does not open or scrape Inbox.
+          </li>
+          <li>
+            <strong>Keep requesting payment every week</strong> while anything is Pending or on Hold.
             Stopping weekly certifications can delay payment even during a review.
           </li>
           <li>
             <strong>Wait for CDLE’s review.</strong>
-            After staff review, the issue may clear, or you may receive a mailed determination
-            (then use Path B if you disagree).
+            Staff may clear Pending/Hold, or mail a determination (then use Path B if you disagree).
+            This site never marks issues Approved or clears holds.
           </li>
           <li>
-            <strong>If locked out of Issues and Determinations,</strong>
+            <strong>If locked out or stuck after upload,</strong>
             use CDLE’s identity-document upload path on their site and call
             <a href="tel:3033189000">303-318-9000</a>
             or toll-free
             <a href="tel:18003885515">1-800-388-5515</a>
-            (Mon–Fri 8 a.m.–4 p.m.) to start unlocking the claim.
+            (Mon–Fri 8 a.m.–4 p.m.).
           </li>
         </ol>
 
         <form class="checklist" id="pi-checklist" aria-label="Path A pending-issue response checklist">
           <label class="check-row">
-            <input type="checkbox" data-persist="pi-open-issue" />
-            <span>Opened every Pending issue in MyUI+ Issues and Determinations (incl. Program Integrity / separation)</span>
+            <input type="checkbox" data-persist="pi-open-pi" />
+            <span>Opened the Program Integrity Pending issue in MyUI+</span>
+          </label>
+          <label class="check-row">
+            <input type="checkbox" data-persist="pi-open-discharge" />
+            <span>Opened the Discharged / separation Pending issue in MyUI+</span>
           </label>
           <label class="check-row">
             <input type="checkbox" data-persist="pi-upload" />
-            <span>Uploaded all requested identity / fact-finding / separation documents via MyUI+</span>
+            <span>Uploaded all requested documents via MyUI+ <em>or</em> confirmed prior uploads already show as submitted</span>
           </label>
           <label class="check-row">
             <input type="checkbox" data-persist="pi-other-pending" />
-            <span>Responded to each remaining Pending eligibility issue</span>
+            <span>Responded to any other Pending eligibility issues listed</span>
           </label>
           <label class="check-row">
             <input type="checkbox" data-persist="pi-weekly" />
-            <span>Continuing weekly payment requests while issues are Pending</span>
+            <span>Continuing weekly payment requests while issues are Pending / on Hold</span>
+          </label>
+        </form>
+
+        <h4 class="path-subhead" id="path-a-followup-title">Already uploaded? Post-upload follow-up</h4>
+        <p class="path-subhead-lede">
+          Use this when documents are already in MyUI+ but Program Integrity and/or Discharged still show
+          <strong>Pending</strong> (or a monetary line stays on <strong>Hold</strong>). Only CDLE can clear those statuses.
+        </p>
+        <form class="checklist" id="followup-checklist" aria-labelledby="path-a-followup-title">
+          <label class="check-row">
+            <input type="checkbox" data-persist="fu-confirm-submit" />
+            <span>Confirmed each upload/response shows as submitted on both Pending issues (PI + Discharged)</span>
           </label>
           <label class="check-row">
-            <input type="checkbox" data-persist="pi-watch" />
-            <span>Watching MyUI+ for status change (Pending → cleared or mailed determination)</span>
+            <input type="checkbox" data-persist="fu-inbox" />
+            <span>Checked MyUI+ Inbox (via official MyUI+ login) for new requests or messages</span>
+          </label>
+          <label class="check-row">
+            <input type="checkbox" data-persist="fu-weekly" />
+            <span>Keeping weekly certifications going while waiting on CDLE review</span>
+          </label>
+          <label class="check-row">
+            <input type="checkbox" data-persist="fu-phones" />
+            <span>If stuck after upload, called CDLE PI/unlock lines (303-318-9000 / 1-800-388-5515)</span>
+          </label>
+          <label class="check-row">
+            <input type="checkbox" data-persist="fu-wait-cdle" />
+            <span>Waiting for CDLE to clear Pending/Hold — not marking anything Approved on this page</span>
           </label>
         </form>
 
@@ -357,7 +412,7 @@
             href="https://cdle.colorado.gov/ui/claimants/myui"
             rel="noopener noreferrer"
             target="_blank"
-          >Open MyUI+ (Issues &amp; Determinations)</a>
+          >Open MyUI+ (Issues, Determinations &amp; Inbox)</a>
           <a
             class="btn btn--ghost"
             href="https://cdle.colorado.gov/ui/claimants/program-integrity-pi-holds"
