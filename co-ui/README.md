@@ -1,0 +1,34 @@
+# CO UI Companion
+
+Unofficial **Colorado Unemployment Insurance** helper page for claimants.
+
+Open [`index.html`](index.html) in a browser, or from the repo root:
+
+```bash
+python3 -m http.server 8080
+# then visit http://localhost:8080/co-ui/
+```
+
+## What this is
+
+- Weekly certification checklist (browser `localStorage` only)
+- Document / “upload all info” prep checklist (labels only — uploads happen only on official MyUI+)
+- **Pending vs Active** status glossary plus two-path guide (Active + dual Pending such as Program Integrity + Discharged → respond/upload or post-upload follow-up in MyUI+; mailed determination → appeal — cannot clear/grant here)
+- Demo-only **employer field** guidance on Path A (Legal Name, DBA, Reporting Method, Account / Unit IDs) so claimants know what those labels mean on a Discharged / separation Pending issue—real values stay in MyUI+ only
+- Educational claim overview with **fictional** sample data (status, WBA, balance, week certified, PI/hold awareness)
+- Outbound links to [MyUI+](https://cdle.colorado.gov/ui/claimants/myui), [Program Integrity (PI) holds](https://cdle.colorado.gov/ui/claimants/program-integrity-pi-holds), [ID.me guidance](https://cdle.colorado.gov/ui/claimants/start-a-claim/idme), [Connecting Colorado](https://www.connectingcolorado.gov/), [appeal rights](https://cdle.colorado.gov/ui/claimants/claimant-guide/claimant-appeal-rights), and [CDLE Unemployment](https://cdle.colorado.gov/unemployment)
+- **Other Colorado & federal benefits** — `#benefits` with a **Cash & tax help** block first (MyUI+, PEAK, Colorado Works / CDHS cash, federal & Colorado EITC, CTC, IRS Free File / VITA, SSI/SSDI, LEAP, CERA, 2-1-1) plus food/health supports (SNAP, Health First Colorado, WIC, CCCAP, Benefits.gov). Outbound-only; this companion does **not** send money, file applications, or check eligibility.
+- Curated free certifications useful for job seekers
+
+## What this is not
+
+- Not affiliated with the State of Colorado or CDLE
+- Not a MyUI+ login, clone, scraper, or API client
+- Does **not** collect, upload, or store SSN, driver’s license, claim credentials, or ID photos
+- **Cannot** remove pending issues, clear Program Integrity / other holds, or grant appeals — respond or appeal in MyUI+; only CDLE decides
+- **Cannot** apply for Medicaid, SNAP, cash assistance, or other state/federal benefits — use official PEAK / agency sites only
+- Not legal advice
+
+## Privacy
+
+Never commit real personal claim data, employer legal names, DBAs, Employer Account / Unit IDs, or identity documents into this repository. Demo fields use obvious placeholders (e.g. Alex Example / `DEMO-2026-00`; employer Example Staffing Partners LLC / `DEMO-EMP-0000`).

@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CO UI Companion — Colorado Unemployment Insurance helper</title>
+  <meta
+    name="description"
+    content="Unofficial Colorado Unemployment Insurance companion: weekly certification checklist, document prep, and job-seeker free certifications. Real claim actions happen on official MyUI+."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="site-banner" role="status">
+    <p>
+      <strong>Unofficial companion.</strong>
+      This is not the Colorado Department of Labor &amp; Employment or MyUI+.
+      File claims, upload documents, request payment, and read official mail only on
+      <a href="https://cdle.colorado.gov/ui/claimants/myui" rel="noopener noreferrer" target="_blank">MyUI+</a>.
+      <strong>This page cannot remove pending issues, clear holds, or grant appeals</strong>
+      — only CDLE can do that after you act in MyUI+.
+    </p>
+  </div>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="#top">CO UI Companion</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#overview">Overview</a>
+        <a href="#weekly">Weekly</a>
+        <a href="#documents">Documents</a>
+        <a href="#paths">Issues &amp; appeals</a>
+        <a href="#benefits">Benefits</a>
+        <a href="#certs">Certifications</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero" aria-labelledby="hero-title">
+      <div class="hero__atmosphere" aria-hidden="true">
+        <svg class="hero__ridgeline" viewBox="0 0 1440 320" preserveAspectRatio="none">
+          <path d="M0 220 L180 140 L320 200 L480 90 L640 170 L820 60 L980 150 L1160 80 L1320 160 L1440 110 L1440 320 L0 320 Z" />
+          <path class="hero__ridgeline--far" d="M0 250 L220 190 L400 230 L560 160 L760 210 L960 140 L1180 200 L1440 170 L1440 320 L0 320 Z" />
+        </svg>
+      </div>
+      <div class="hero__content">
+        <p class="brand-mark">CO UI Companion</p>
+        <h1 id="hero-title">Stay on top of your Colorado UI claim</h1>
+        <p class="hero__lede">
+          A private checklist and walkthrough for weekly certifications, documents, and job-seeker training—while every real action stays on official MyUI+.
+        </p>
+        <div class="hero__actions">
+          <a
+            class="btn btn--primary"
+            href="https://cdle.colorado.gov/ui/claimants/myui"
+            rel="noopener noreferrer"
+            target="_blank"
+          >Open MyUI+</a>
+          <a class="btn btn--ghost" href="#weekly">Weekly checklist</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="section section--narrow" aria-labelledby="how-title">
+      <h2 id="how-title">How this works</h2>
+      <p>
+        CDLE’s MyUI+ is the only place to manage your claim. This page helps you prepare: what to report each week, which documents to have ready, and where to find free certifications while you look for work.
+      </p>
+      <ul class="plain-list">
+        <li>No login here — we never ask for ID.me, SSN, or MyUI credentials.</li>
+        <li>Demo claim data below is fictional sample content for layout only.</li>
+        <li>Official help starts at <a href="https://cdle.colorado.gov/unemployment" rel="noopener noreferrer" target="_blank">cdle.colorado.gov/unemployment</a>.</li>
+      </ul>
+    </section>
+
+    <section id="overview" class="section" aria-labelledby="overview-title">
+      <div class="section__intro">
+        <h2 id="overview-title">Claim overview (demo)</h2>
+        <p>
+          Educational layout of MyUI claim concepts—status, weekly benefit amount (WBA), remaining balance,
+          week last certified, and Program Integrity / hold awareness. All figures below are
+          <strong>sample only</strong> (not a real account).
+        </p>
+      </div>
+      <div class="claim-banner" aria-label="Demo claim summary">
+        <div>
+          <span class="eyebrow">Demo claimant</span>
+          <p class="claim-banner__name">Alex Example</p>
+        </div>
+        <dl class="claim-banner__meta">
+          <div>
+            <dt>Claim ID</dt>
+            <dd>DEMO-2026-00</dd>
+          </div>
+          <div>
+            <dt>Status</dt>
+            <dd><span class="pill">Active (sample)</span></dd>
+          </div>
+          <div>
+            <dt>Program</dt>
+            <dd>Standard UI</dd>
+          </div>
+        </dl>
+      </div>
+      <div class="stat-grid" role="list">
+        <article class="stat" role="listitem">
+          <h3>Weekly benefit (WBA)</h3>
+          <p class="stat__value">$000</p>
+          <p class="stat__note">Sample only — check MyUI+ for yours</p>
+        </article>
+        <article class="stat" role="listitem">
+          <h3>Remaining balance</h3>
+          <p class="stat__value">$0,000</p>
+          <p class="stat__note">Updates after each paid week</p>
+        </article>
+        <article class="stat" role="listitem">
+          <h3>Eligibility issues</h3>
+          <p class="stat__value"><span class="pill pill--warn">Pending (sample)</span></p>
+          <p class="stat__note"><a href="#paths">Respond in MyUI+</a> — can coexist with Active claim</p>
+        </article>
+        <article class="stat" role="listitem">
+          <h3>Week last certified</h3>
+          <p class="stat__value">—</p>
+          <p class="stat__note">Request payment every week you are out of work</p>
+        </article>
+      </div>
+
+      <div class="status-glossary" aria-labelledby="status-glossary-title">
+        <h3 id="status-glossary-title">Pending issues vs Active claim</h3>
+        <p>
+          In MyUI+, <strong>Active</strong> (Monetary Determination) and <strong>Pending</strong> (Determination of Eligibility)
+          are different columns. An Active claim can still have Pending issues—and sometimes a monetary line on
+          <strong>Hold</strong>. Keep weekly certifications while you work Pending items.
+        </p>
+        <dl>
+          <div>
+            <dt>Active</dt>
+            <dd>Current monetary determination / claim year is open. Still request payment each week.</dd>
+          </div>
+          <div>
+            <dt>Pending</dt>
+            <dd>An eligibility issue (e.g. Program Integrity, separation) awaits your response or CDLE review—not a final denial.</dd>
+          </div>
+          <div>
+            <dt>Hold</dt>
+            <dd>Payment on a monetary determination may be blocked until identity/integrity (or other) review finishes.</dd>
+          </div>
+          <div>
+            <dt>Inactive</dt>
+            <dd>Older or closed monetary period—usually not the current benefit year you certify against.</dd>
+          </div>
+        </dl>
+      </div>
+
+      <p class="section__cta-line">
+        <a class="text-link" href="https://cdle.colorado.gov/ui/claimants/myui" rel="noopener noreferrer" target="_blank">View your real claim on MyUI+</a>
+        ·
+        <a class="text-link" href="#path-a">Path A — clear Pending while Active</a>
+      </p>
+    </section>
+
+    <section id="weekly" class="section section--tint" aria-labelledby="weekly-title">
+      <div class="section__intro">
+        <h2 id="weekly-title">Weekly certification checklist</h2>
+        <p>
+          You must request benefit payment each week you are unemployed. CDLE notes claims can take several weeks to process—keep certifying anyway.
+          Progress is stored only in this browser.
+        </p>
+      </div>
+      <form class="checklist" id="weekly-checklist" aria-describedby="weekly-title">
+        <label class="check-row">
+          <input type="checkbox" name="able" data-persist="weekly-able" />
+          <span>I was able and available to work this week</span>
+        </label>
+        <label class="check-row">
+          <input type="checkbox" name="income" data-persist="weekly-income" />
+          <span>I am ready to report any income and hours worked</span>
+        </label>
+        <label class="check-row">
+          <input type="checkbox" name="search" data-persist="weekly-search" />
+          <span>I logged my work-search activities for the week</span>
+        </label>
+        <label class="check-row">
+          <input type="checkbox" name="connecting" data-persist="weekly-connecting" />
+          <span>I registered / stay current on <a href="https://www.connectingcolorado.gov/" rel="noopener noreferrer" target="_blank">ConnectingColorado.gov</a> (required within seven days of filing)</span>
+        </label>
+        <label class="check-row">
+          <input type="checkbox" name="request" data-persist="weekly-request" />
+          <span>I will submit the weekly payment request in MyUI+</span>
+        </label>
+      </form>
+      <div class="hero__actions">
+        <a
+          class="btn btn--primary"
+          href="https://cdle.colorado.gov/ui/claimants/myui"
+          rel="noopener noreferrer"
+          target="_blank"
+        >Start weekly certification on MyUI+</a>
+        <button type="button" class="btn btn--ghost" id="reset-weekly">Reset checklist</button>
+      </div>
+    </section>
+
+    <section id="documents" class="section" aria-labelledby="documents-title">
+      <div class="section__intro">
+        <h2 id="documents-title">Documents to upload (on MyUI+ only)</h2>
+        <p>
+          Checklist labels only—this page never uploads files or stores identity data.
+          When CDLE asks for documents (identity verification, Issues &amp; Determinations, or related reviews), upload them only in official
+          <a href="https://cdle.colorado.gov/ui/claimants/myui" rel="noopener noreferrer" target="_blank">MyUI+</a>.
+          This companion cannot clear a hold or submit paperwork to CDLE for you.
+        </p>
+      </div>
+      <form class="checklist" id="doc-checklist" aria-label="Document prep checklist for MyUI+">
+        <label class="check-row">
+          <input type="checkbox" data-persist="doc-dl" />
+          <span>Driver license or state ID (photo ID) — ready to upload in MyUI+</span>
+        </label>
+        <label class="check-row">
+          <input type="checkbox" data-persist="doc-ssn" />
+          <span>Social Security card or number — use only through official ID.me / MyUI+ (never paste into this page or email)</span>
+        </label>
+        <label class="check-row">
+          <input type="checkbox" data-persist="doc-birth" />
+          <span>Birth certificate (if MyUI+ / CDLE requests it for identity)</span>
+        </label>
+        <label class="check-row">
+          <input type="checkbox" data-persist="doc-sep" />
+          <span>Separation / layoff documents or final pay stubs</span>
+        </label>
+        <label class="check-row">
+          <input type="checkbox" data-persist="doc-employer-fields" />
+          <span>On any Discharged / separation Pending issue, noted Legal Name, DBA, Reporting Method, and Employer Account / Unit IDs in MyUI+ (demo labels only on this page—do not type real IDs here)</span>
+        </label>
+        <label class="check-row">
+          <input type="checkbox" data-persist="doc-employers" />
+          <span>Employer history for the last 18 months (names, addresses, dates, pay rates — have ready; do not enter real values here)</span>
+        </label>
+        <label class="check-row">
+          <input type="checkbox" data-persist="doc-issues" />
+          <span>Open any Pending items under MyUI+ → View and Maintain Account Information → Issues and Determinations</span>
+        </label>
+        <label class="check-row">
+          <input type="checkbox" data-persist="doc-upload-all" />
+          <span>Upload all info CDLE requested on that issue (or identity upload path) in MyUI+ — not on this site</span>
+        </label>
+        <label class="check-row">
+          <input type="checkbox" data-persist="doc-weekly" />
+          <span>Keep requesting weekly payment in MyUI+ while any review is pending</span>
+        </label>
+      </form>
+      <div class="hero__actions">
+        <a
+          class="btn btn--primary"
+          href="https://cdle.colorado.gov/ui/claimants/myui"
+          rel="noopener noreferrer"
+          target="_blank"
+        >Open MyUI+ to upload</a>
+        <a
+          class="btn btn--ghost"
+          href="https://cdle.colorado.gov/ui/claimants/program-integrity-pi-holds"
+          rel="noopener noreferrer"
+          target="_blank"
+        >Program Integrity (PI) holds</a>
+      </div>
+      <p class="section__cta-line">
+        <a class="text-link" href="https://cdle.colorado.gov/ui/claimants/start-a-claim/idme" rel="noopener noreferrer" target="_blank">ID.me verification guidance (CDLE)</a>
+        ·
+        <a class="text-link" href="https://cdle.colorado.gov/ui/claimants/claimant-guide/claimant-appeal-rights" rel="noopener noreferrer" target="_blank">Appeal rights</a>
+      </p>
+    </section>
+
+    <section id="paths" class="section" aria-labelledby="paths-title">
+      <div class="section__intro">
+        <h2 id="paths-title">Pending issues / Active claim — what to do</h2>
+        <p>
+          If Monetary Determination shows <strong>Active</strong> and Determination of Eligibility still shows
+          <strong>Pending</strong>, use Path A now. If a determination was already mailed and you disagree, use Path B.
+          <strong>This companion cannot remove Pending issues, clear a Hold, or grant an appeal</strong>
+          — only CDLE can, after you act in official MyUI+.
+        </p>
+      </div>
+
+      <p class="path-chooser" role="navigation" aria-label="Choose your path">
+        <a class="btn btn--primary" href="#path-a">Path A — Active + Pending issues</a>
+        <a class="btn btn--ghost" href="#path-b">Path B — Determination mailed / disagree</a>
+      </p>
+
+      <article id="path-a" class="path-block" aria-labelledby="path-a-title">
+        <p class="path-label">Path A</p>
+        <h3 id="path-a-title">Active claim with Pending issues</h3>
+        <p>
+          Common pattern: claim status <strong>Active</strong>, while Issues &amp; Determinations lists more than one
+          item as <strong>Pending</strong>—often <strong>Program Integrity</strong> and a
+          <strong>Discharged / separation</strong> issue at the same time. Respond and upload in MyUI+ for each row.
+          “Pending” is not a denial—CDLE clears after review. Keep requesting payment every week while Active.
+          Labels below are <strong>demo examples only</strong> (not a real claim).
+        </p>
+
+        <div class="pending-rows" aria-labelledby="pending-rows-title">
+          <h4 id="pending-rows-title">Demo: two Pending issues at once</h4>
+          <ul class="pending-rows__list" role="list">
+            <li>
+              <span class="pending-rows__name">Program Integrity</span>
+              <span class="pill pill--warn">Pending (sample)</span>
+              <span class="pending-rows__hint">Identity / integrity review — may also show a monetary Hold</span>
+            </li>
+            <li>
+              <span class="pending-rows__name">Discharged (separation)</span>
+              <span class="pill pill--warn">Pending (sample)</span>
+              <span class="pending-rows__hint">Job-separation / discharge fact-finding — separate from PI</span>
+            </li>
+          </ul>
+
+          <aside class="employer-demo" aria-labelledby="employer-demo-title">
+            <p class="eyebrow">Demo employer on Discharged issue</p>
+            <h4 id="employer-demo-title">Example Staffing Partners LLC</h4>
+            <p class="employer-demo__lede">
+              Fictional sample only—shows fields claimants often see when a Discharged / separation Pending
+              issue names the separating employer. Confirm the real values in MyUI+; never enter them here.
+            </p>
+            <dl class="employer-demo__meta">
+              <div>
+                <dt>Legal Name</dt>
+                <dd>Example Staffing Partners LLC</dd>
+              </div>
+              <div>
+                <dt>Doing Business As (DBA)</dt>
+                <dd>Sample Retail Co</dd>
+              </div>
+              <div>
+                <dt>Reporting Method</dt>
+                <dd>Contributory (sample)</dd>
+              </div>
+              <div>
+                <dt>Employer Account ID</dt>
+                <dd>DEMO-EMP-0000</dd>
+              </div>
+              <div>
+                <dt>Employer Unit ID</dt>
+                <dd>0</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+
+        <div class="employer-fields-guide" aria-labelledby="employer-fields-title">
+          <h4 id="employer-fields-title">Employer fields on a Discharged / separation issue</h4>
+          <p>
+            MyUI+ may show Legal Name, DBA, Reporting Method, Employer Account ID, and Employer Unit ID so CDLE
+            and the parties know <em>which</em> separating employer the fact-finding is about. These labels identify
+            the employer for the Pending issue—they are not a determination by themselves. Respond, upload separation
+            paperwork, and correct mismatches <strong>only in official MyUI+</strong>. This companion never stores real
+            employer IDs or clears Pending.
+          </p>
+          <dl>
+            <div>
+              <dt>Legal Name</dt>
+              <dd>Registered employer name on the UI account (may differ from the store or brand you worked under).</dd>
+            </div>
+            <div>
+              <dt>Doing Business As (DBA)</dt>
+              <dd>Trade name customers see—useful when the legal entity and everyday brand differ.</dd>
+            </div>
+            <div>
+              <dt>Reporting Method</dt>
+              <dd>How the employer reports wages to UI (e.g. Contributory). Context for CDLE—not something you change here.</dd>
+            </div>
+            <div>
+              <dt>Employer Account ID</dt>
+              <dd>CDLE’s employer account number for that business. Check it matches the job you left; reply in MyUI+ if wrong.</dd>
+            </div>
+            <div>
+              <dt>Employer Unit ID</dt>
+              <dd>Unit / location code under that account (often <code>0</code> when there is a single unit).</dd>
+            </div>
+          </dl>
+        </div>
+
+        <ol class="steps-list">
+          <li>
+            <strong>Open Issues &amp; Determinations in MyUI+.</strong>
+            Log in → <em>View and Maintain Account Information</em> → <em>Issues and Determinations</em>
+            → open <em>each</em> Pending row (Program Integrity, Discharged/separation, and any others).
+          </li>
+          <li>
+            <strong>On the Discharged / separation issue,</strong> confirm the Legal Name and DBA match the employer
+            you separated from. If the wrong employer is listed, note that in your MyUI+ response—do not paste real
+            account numbers into this companion.
+          </li>
+          <li>
+            <strong>If you still need to upload:</strong> respond and upload what CDLE asked for on each Pending issue
+            (photo ID, identity proof, fact-finding answers, separation paperwork). Prefer the issue link in MyUI+.
+            Do not email SSN or ID photos to unofficial addresses.
+          </li>
+          <li>
+            <strong>If you already uploaded everything:</strong> skip re-uploading. Confirm each submission shows as
+            received, then use the post-upload follow-up below. Uploading alone does not clear Pending or Hold—
+            only CDLE review does.
+          </li>
+          <li>
+            <strong>Check MyUI+ Inbox</strong> (after login via the official MyUI+ entry page) for staff messages,
+            document requests, or notices about either Pending issue. This companion does not open or scrape Inbox.
+          </li>
+          <li>
+            <strong>Keep requesting payment every week</strong> while anything is Pending or on Hold.
+            Stopping weekly certifications can delay payment even during a review.
+          </li>
+          <li>
+            <strong>Wait for CDLE’s review.</strong>
+            Staff may clear Pending/Hold, or mail a determination (then use Path B if you disagree).
+            This site never marks issues Approved or clears holds.
+          </li>
+          <li>
+            <strong>If locked out or stuck after upload,</strong>
+            use CDLE’s identity-document upload path on their site and call
+            <a href="tel:3033189000">303-318-9000</a>
+            or toll-free
+            <a href="tel:18003885515">1-800-388-5515</a>
+            (Mon–Fri 8 a.m.–4 p.m.).
+          </li>
+        </ol>
+
+        <form class="checklist" id="pi-checklist" aria-label="Path A pending-issue response checklist">
+          <label class="check-row">
+            <input type="checkbox" data-persist="pi-open-pi" />
+            <span>Opened the Program Integrity Pending issue in MyUI+</span>
+          </label>
+          <label class="check-row">
+            <input type="checkbox" data-persist="pi-open-discharge" />
+            <span>Opened the Discharged / separation Pending issue in MyUI+</span>
+          </label>
+          <label class="check-row">
+            <input type="checkbox" data-persist="pi-confirm-employer" />
+            <span>Confirmed the Discharged issue shows the correct employer (legal name / DBA) in MyUI+</span>
+          </label>
+          <label class="check-row">
+            <input type="checkbox" data-persist="pi-upload" />
+            <span>Uploaded all requested documents via MyUI+ <em>or</em> confirmed prior uploads already show as submitted</span>
+          </label>
+          <label class="check-row">
+            <input type="checkbox" data-persist="pi-other-pending" />
+            <span>Responded to any other Pending eligibility issues listed</span>
+          </label>
+          <label class="check-row">
+            <input type="checkbox" data-persist="pi-weekly" />
+            <span>Continuing weekly payment requests while issues are Pending / on Hold</span>
+          </label>
+        </form>
+
+        <h4 class="path-subhead" id="path-a-followup-title">Already uploaded? Post-upload follow-up</h4>
+        <p class="path-subhead-lede">
+          Use this when documents are already in MyUI+ but Program Integrity and/or Discharged still show
+          <strong>Pending</strong> (or a monetary line stays on <strong>Hold</strong>). Only CDLE can clear those statuses.
+        </p>
+        <form class="checklist" id="followup-checklist" aria-labelledby="path-a-followup-title">
+          <label class="check-row">
+            <input type="checkbox" data-persist="fu-confirm-submit" />
+            <span>Confirmed each upload/response shows as submitted on both Pending issues (PI + Discharged)</span>
+          </label>
+          <label class="check-row">
+            <input type="checkbox" data-persist="fu-confirm-employer" />
+            <span>Confirmed the Discharged issue shows the correct employer (legal name / DBA) in MyUI+</span>
+          </label>
+          <label class="check-row">
+            <input type="checkbox" data-persist="fu-inbox" />
+            <span>Checked MyUI+ Inbox (via official MyUI+ login) for new requests or messages</span>
+          </label>
+          <label class="check-row">
+            <input type="checkbox" data-persist="fu-weekly" />
+            <span>Keeping weekly certifications going while waiting on CDLE review</span>
+          </label>
+          <label class="check-row">
+            <input type="checkbox" data-persist="fu-phones" />
+            <span>If stuck after upload, called CDLE PI/unlock lines (303-318-9000 / 1-800-388-5515)</span>
+          </label>
+          <label class="check-row">
+            <input type="checkbox" data-persist="fu-wait-cdle" />
+            <span>Waiting for CDLE to clear Pending/Hold — not marking anything Approved on this page</span>
+          </label>
+        </form>
+
+        <div class="hero__actions">
+          <a
+            class="btn btn--primary"
+            href="https://cdle.colorado.gov/ui/claimants/myui"
+            rel="noopener noreferrer"
+            target="_blank"
+          >Open MyUI+ (Issues, Determinations &amp; Inbox)</a>
+          <a
+            class="btn btn--ghost"
+            href="https://cdle.colorado.gov/ui/claimants/program-integrity-pi-holds"
+            rel="noopener noreferrer"
+            target="_blank"
+          >Program Integrity (PI) holds</a>
+        </div>
+      </article>
+
+      <article id="path-b" class="path-block" aria-labelledby="path-b-title">
+        <p class="path-label">Path B</p>
+        <h3 id="path-b-title">Determination already mailed / you disagree</h3>
+        <p>
+          If CDLE has already mailed a determination and you disagree with it, file an appeal in MyUI+.
+          This site cannot approve or “grant” an appeal—only the appeals process through CDLE can.
+        </p>
+
+        <ol class="steps-list">
+          <li>
+            <strong>File the appeal in MyUI+</strong> under Issues and Determinations within
+            <strong>20 calendar days</strong> of the mail date
+            (next business day if day 20 is a weekend or holiday). Start with a detailed reason you disagree; add evidence before the hearing.
+          </li>
+          <li>
+            <strong>Check in by 2:00 p.m. the day before</strong> your hearing (instructions are on the Notice of Hearing). Missing check-in can dismiss the appeal.
+          </li>
+          <li>
+            <strong>Keep certifying weekly</strong> during the appeal—if you win, CDLE only pays weeks you stayed eligible.
+          </li>
+          <li>
+            <strong>Mail/fax backup if needed:</strong> Unemployment Appeals Section, PO Box 8988, Denver CO 80201-8988 · fax 303-318-9014 (include front and back of the determination).
+          </li>
+          <li>
+            <strong>Read official appeal rights</strong> on CDLE’s site. Further review goes to the Industrial Claim Appeals Office after a hearing decision.
+          </li>
+        </ol>
+
+        <form class="checklist" id="appeal-checklist" aria-label="Path B appeal checklist">
+          <label class="check-row">
+            <input type="checkbox" data-persist="appeal-read-mail" />
+            <span>Noted the determination mail date and the 20-calendar-day appeal window</span>
+          </label>
+          <label class="check-row">
+            <input type="checkbox" data-persist="appeal-file" />
+            <span>Filed (or will file) the appeal in MyUI+ Issues and Determinations</span>
+          </label>
+          <label class="check-row">
+            <input type="checkbox" data-persist="appeal-weekly" />
+            <span>Continuing weekly payment requests during the appeal</span>
+          </label>
+          <label class="check-row">
+            <input type="checkbox" data-persist="appeal-checkin" />
+            <span>Noted hearing check-in deadline (2:00 p.m. day before)</span>
+          </label>
+          <label class="check-row">
+            <input type="checkbox" data-persist="appeal-rights" />
+            <span>Reviewed CDLE claimant appeal rights</span>
+          </label>
+        </form>
+
+        <div class="hero__actions">
+          <a
+            class="btn btn--primary"
+            href="https://cdle.colorado.gov/ui/claimants/myui"
+            rel="noopener noreferrer"
+            target="_blank"
+          >File / check appeal on MyUI+</a>
+          <a
+            class="btn btn--ghost"
+            href="https://cdle.colorado.gov/ui/claimants/claimant-guide/claimant-appeal-rights"
+            rel="noopener noreferrer"
+            target="_blank"
+          >Claimant appeal rights</a>
+        </div>
+      </article>
+
+      <div class="limit-callout" role="note">
+        <p>
+          <strong>Hard limit:</strong> CO UI Companion cannot remove pending issues, clear Program Integrity holds,
+          or grant appeals on real MyUI+ / CDLE accounts. Act only in official MyUI+; CDLE decides after review.
+        </p>
+      </div>
+
+      <ul class="plain-list" style="margin-top: 1.5rem">
+        <li>Allow pop-ups for MyUI+ so issue and appeal forms can open.</li>
+        <li>CDLE staff will never ask for your ID.me password.</li>
+        <li>MyUI+ automated help: 303-813-2800 · toll-free 1-888-550-2800.</li>
+        <li>PI hold / unlock line (CDLE): 303-318-9000 · toll-free 1-800-388-5515.</li>
+      </ul>
+      <p class="section__cta-line">
+        <a class="text-link" href="https://cdle.colorado.gov/ui/claimants/claimant-guide/claimant-appeal-rights" rel="noopener noreferrer" target="_blank">Claimant appeal rights</a>
+        ·
+        <a class="text-link" href="https://cdle.colorado.gov/ui/claimants/claimant-guide/quick-reference-guide" rel="noopener noreferrer" target="_blank">Quick reference</a>
+        ·
+        <a class="text-link" href="https://cdle.colorado.gov/ui/claimants/program-integrity-pi-holds" rel="noopener noreferrer" target="_blank">Program Integrity (PI) holds</a>
+      </p>
+      <!-- Legacy anchor for older links -->
+      <div id="integrity" hidden aria-hidden="true"></div>
+    </section>
+
+    <section id="benefits" class="section" aria-labelledby="benefits-title">
+      <div class="section__intro">
+        <h2 id="benefits-title">Other Colorado &amp; federal benefits (apply on official sites)</h2>
+        <p>
+          Looking for legitimate “free money”? Start with the <a href="#cash-help">Cash &amp; tax help</a> list—
+          real government cash, tax credits, and bill assistance. This page only links out; agencies decide eligibility.
+          <strong>CO UI Companion cannot send money, deposit funds into MyUI+, apply for you, or say you are approved.</strong>
+          There is no current federal stimulus check program to claim here—ignore crypto giveaways and prize scams.
+        </p>
+      </div>
+
+      <div id="cash-help" class="benefits-group" aria-labelledby="cash-help-title">
+        <h3 id="cash-help-title" class="path-subhead">Cash &amp; tax help (official “free money”)</h3>
+        <p class="path-subhead-lede">
+          Programs that may put cash (or reduce bills) in your pocket if you qualify. Apply only on the official sites below.
+        </p>
+        <ul class="cert-list">
+          <li>
+            <a href="https://cdle.colorado.gov/ui/claimants/myui" rel="noopener noreferrer" target="_blank">Colorado Unemployment (MyUI+)</a>
+            <span>Weekly UI benefit payments for eligible claimants—file, certify, and get paid only through CDLE’s MyUI+. Hub: <a href="https://cdle.colorado.gov/unemployment" rel="noopener noreferrer" target="_blank">cdle.colorado.gov/unemployment</a>.</span>
+          </li>
+          <li>
+            <a href="https://peak.my.site.com/peak/s/peak-landing-page?language=en_US" rel="noopener noreferrer" target="_blank">Colorado PEAK — apply &amp; manage benefits</a>
+            <span>Official state portal for medical, food (SNAP), cash (Colorado Works / TANF), and related Colorado benefits. Overview: <a href="https://co.colorado.gov/colorado-peak" rel="noopener noreferrer" target="_blank">co.colorado.gov/colorado-peak</a>.</span>
+          </li>
+          <li>
+            <a href="https://cdhs.colorado.gov/colorado-works" rel="noopener noreferrer" target="_blank">Colorado Works (TANF cash assistance)</a>
+            <span>Monthly cash aid, training, and job supports for eligible low-income families—apply through PEAK or your county. Overview: <a href="https://cdhs.colorado.gov/cash-assistance" rel="noopener noreferrer" target="_blank">CDHS cash assistance</a>.</span>
+          </li>
+          <li>
+            <a href="https://cdhs.colorado.gov/cash-assistance" rel="noopener noreferrer" target="_blank">CDHS Adult Financial / other cash programs</a>
+            <span>State cash programs (e.g. Old Age Pension, Aid to the Needy Disabled) for eligible adults—apply via PEAK or county human services.</span>
+          </li>
+          <li>
+            <a href="https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc" rel="noopener noreferrer" target="_blank">Federal Earned Income Tax Credit (EITC)</a>
+            <span>Refundable IRS tax credit for eligible low- to moderate-income workers—claimed on your federal return (may increase your refund). Check: <a href="https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/use-the-eitc-assistant" rel="noopener noreferrer" target="_blank">EITC Assistant</a>.</span>
+          </li>
+          <li>
+            <a href="https://tax.colorado.gov/income-tax-topics-earned-income-tax-credit" rel="noopener noreferrer" target="_blank">Colorado Earned Income Tax Credit</a>
+            <span>Refundable state credit for eligible Colorado residents (generally based on federal EITC)—claimed on your Colorado return. Assistant: <a href="https://tax.colorado.gov/EITC-assistant" rel="noopener noreferrer" target="_blank">tax.colorado.gov/EITC-assistant</a>.</span>
+          </li>
+          <li>
+            <a href="https://www.irs.gov/credits-deductions/individuals/child-tax-credit-and-credit-for-other-dependents" rel="noopener noreferrer" target="_blank">Child Tax Credit (CTC) / Additional CTC</a>
+            <span>IRS credit for qualifying children; Additional CTC can be refundable for eligible filers. Claim on your federal tax return—not a separate “stimulus” app.</span>
+          </li>
+          <li>
+            <a href="https://www.irs.gov/filing/free-file-do-your-federal-taxes-for-free" rel="noopener noreferrer" target="_blank">IRS Free File</a>
+            <span>Official free federal e-file path when the season is open (income limits apply)—use it to claim credits like EITC/CTC. In-person help: <a href="https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers" rel="noopener noreferrer" target="_blank">VITA / TCE</a>.</span>
+          </li>
+          <li>
+            <a href="https://www.ssa.gov/apply" rel="noopener noreferrer" target="_blank">Social Security — SSI / SSDI apply</a>
+            <span>Official SSA entry for Supplemental Security Income and disability benefits (not Colorado UI).</span>
+          </li>
+          <li>
+            <a href="https://cdhs.colorado.gov/leap" rel="noopener noreferrer" target="_blank">LEAP — energy / heating assistance</a>
+            <span>Colorado Low-income Energy Assistance Program—seasonal help paying heating costs (often paid to the utility). Apply via PEAK from the CDHS LEAP page (Nov–Apr season).</span>
+          </li>
+          <li>
+            <a href="https://doh.colorado.gov/emergency-rental-assistance" rel="noopener noreferrer" target="_blank">Colorado Emergency Rental Assistance (CERA)</a>
+            <span>State Division of Housing emergency rent help for eligible households at risk of eviction—limited slots; check current apply windows on the DOH site.</span>
+          </li>
+          <li>
+            <a href="https://www.211colorado.org/" rel="noopener noreferrer" target="_blank">2-1-1 Colorado — local emergency &amp; cash aid directory</a>
+            <span>Statewide referral (dial 2-1-1) to local food, rent, utility, and emergency assistance. Not a payment app—navigators point you to official / community programs.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div id="other-supports" class="benefits-group" aria-labelledby="other-supports-title">
+        <h3 id="other-supports-title" class="path-subhead">Food, health &amp; other supports</h3>
+        <p class="path-subhead-lede">
+          These reduce costs or add non-cash benefits. Still apply only on official agency sites.
+        </p>
+        <ul class="cert-list">
+          <li>
+            <a href="https://cdhs.colorado.gov/snap" rel="noopener noreferrer" target="_blank">Food Assistance (SNAP)</a>
+            <span>Colorado SNAP info and how to apply via PEAK (CDHS). Federal SNAP overview: <a href="https://www.fns.usda.gov/snap/supplemental-nutrition-assistance-program" rel="noopener noreferrer" target="_blank">USDA FNS</a>.</span>
+          </li>
+          <li>
+            <a href="https://www.healthfirstcolorado.gov/apply-now/" rel="noopener noreferrer" target="_blank">Health First Colorado (Medicaid) — apply</a>
+            <span>Official apply options for Colorado’s Medicaid program; PEAK is the fastest online path.</span>
+          </li>
+          <li>
+            <a href="https://www.coloradowic.gov/eligibility/apply" rel="noopener noreferrer" target="_blank">Colorado WIC</a>
+            <span>Nutrition support for eligible pregnant / postpartum people, infants, and children under five (CDPHE).</span>
+          </li>
+          <li>
+            <a href="https://cdec.colorado.gov/for-families/colorado-child-care-assistance-program-cccap-for-families" rel="noopener noreferrer" target="_blank">Colorado Child Care Assistance (CCCAP)</a>
+            <span>Child care help for eligible working or job-seeking families; apply online (including PEAK) or through your county.</span>
+          </li>
+          <li>
+            <a href="https://www.benefits.gov/" rel="noopener noreferrer" target="_blank">Benefits.gov — federal benefit finder</a>
+            <span>U.S. government site to discover additional federal (and some state) programs and where to apply.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="limit-callout" role="note">
+        <p>
+          <strong>Hard limit:</strong> This companion never pays benefits, never logs into PEAK, MyUI+, IRS, Health First Colorado,
+          Benefits.gov, or SSA for you, and never collects SSN, claim IDs, or other personal data.
+          Only the official sites above can determine eligibility or issue money.
+        </p>
+      </div>
+      <p class="section__cta-line">
+        <a class="text-link" href="#cash-help">Cash &amp; tax help</a>
+        ·
+        <a class="text-link" href="https://peak.my.site.com/peak/s/afb-lets-get-started?language=en_US" rel="noopener noreferrer" target="_blank">Start a PEAK application</a>
+        ·
+        <a class="text-link" href="https://cdhs.colorado.gov/cash-assistance" rel="noopener noreferrer" target="_blank">CDHS cash assistance overview</a>
+      </p>
+    </section>
+
+    <section id="certs" class="section section--tint" aria-labelledby="certs-title">
+      <div class="section__intro">
+        <h2 id="certs-title">Free certifications for job seekers</h2>
+        <p>
+          Training while you search. Highlighted from this repo’s curated free-certification list—especially programs aimed at unemployed or underemployed learners.
+        </p>
+      </div>
+      <ul class="cert-list">
+        <li>
+          <a href="https://aws.amazon.com/training/restart/" rel="noopener noreferrer" target="_blank">AWS re/Start</a>
+          <span>Full-time cloud training for unemployed and underemployed individuals</span>
+        </li>
+        <li>
+          <a href="https://www.freecodecamp.org/" rel="noopener noreferrer" target="_blank">freeCodeCamp</a>
+          <span>Web, JS, data, and more with free certifications</span>
+        </li>
+        <li>
+          <a href="https://cognitiveclass.ai/" rel="noopener noreferrer" target="_blank">IBM Cognitive Class</a>
+          <span>AI and data courses with badges</span>
+        </li>
+        <li>
+          <a href="https://training.linuxfoundation.org/resources/?_sft_content_type=free-course" rel="noopener noreferrer" target="_blank">Linux Foundation free courses</a>
+          <span>Free courses with finishing exams &amp; confirmations</span>
+        </li>
+        <li>
+          <a href="https://analytics.google.com/analytics/academy/" rel="noopener noreferrer" target="_blank">Google Analytics Academy</a>
+          <span>Free analytics courses with certificates</span>
+        </li>
+      </ul>
+      <p class="section__cta-line">
+        Full list in the repository
+        <a class="text-link" href="../README.md">README.md</a>
+        or on
+        <a class="text-link" href="https://free-certifications.com/" rel="noopener noreferrer" target="_blank">free-certifications.com</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>CO UI Companion</strong> — unofficial, community-built helper for Colorado Unemployment Insurance claimants.</p>
+    <p>
+      Official:
+      <a href="https://cdle.colorado.gov/unemployment" rel="noopener noreferrer" target="_blank">CDLE Unemployment</a>
+      ·
+      <a href="https://cdle.colorado.gov/ui/claimants/myui" rel="noopener noreferrer" target="_blank">MyUI+</a>
+      ·
+      <a href="https://www.connectingcolorado.gov/" rel="noopener noreferrer" target="_blank">Connecting Colorado</a>
+      ·
+      <a href="https://co.colorado.gov/colorado-peak" rel="noopener noreferrer" target="_blank">Colorado PEAK</a>
+      ·
+      <a href="https://www.benefits.gov/" rel="noopener noreferrer" target="_blank">Benefits.gov</a>
+    </p>
+    <p class="site-footer__fine">
+      Not affiliated with the State of Colorado. Do not enter real SSN, driver’s license, or claim credentials on this page.
+      MIT-licensed alongside the Free-Certifications repository.
+    </p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
