@@ -36,6 +36,7 @@ Check them out and take advantage of amazing free resources!
 ## Table of Contents
 
 - [CO UI Companion](co-ui/) (Colorado Unemployment Insurance helper)
+- [CDLE administrative pathway](co-ui/admin-pathway.md) (PI hold, appeal, hearing, ICAO review, and implementation)
 - [General](#general)
 - [Security](#security)
 - [Databases](#databases)
