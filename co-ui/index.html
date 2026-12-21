@@ -204,7 +204,8 @@
             <input id="ws-reminder-note" type="text" maxlength="90" placeholder="e.g. Check MyUI+ inbox" />
           </label>
           <button class="btn btn--primary" id="ws-reminder-save" type="button">Save reminder</button>
-          <ul id="ws-reminders" class="workspace-reminders" aria-live="polite"></ul>
+          <p id="ws-reminder-feedback" class="workspace-feedback" role="status" aria-live="polite"></p>
+          <ul id="ws-reminders" class="workspace-reminders"></ul>
         </article>
       </div>
       <article class="workspace-panel workspace-weekly">
@@ -217,6 +218,7 @@
           </label>
           <button class="btn btn--primary" type="submit">Add week</button>
         </form>
+        <p id="ws-week-feedback" class="workspace-feedback" role="status" aria-live="polite"></p>
         <div class="workspace-table-wrap"><table class="workspace-table"><thead><tr><th>Week ending</th><th>Personal log status</th><th>Action</th></tr></thead><tbody id="ws-weeks"><tr><td colspan="3">No weeks logged yet.</td></tr></tbody></table></div>
       </article>
       <div class="workspace-actions">
@@ -264,6 +266,7 @@
         </div>
         <div id="hold-progress-list" class="hold-progress-list"></div>
         <button class="btn btn--ghost" id="hold-reset" type="button">Reset this scenario checklist</button>
+        <p id="hold-storage-status" class="workspace-feedback" role="status" aria-live="polite"></p>
         <p class="workspace-footnote">Checklist progress is saved only in this browser profile. It is not submitted to CDLE and is not proof that a task was completed or received.</p>
       </div>
     </section>
