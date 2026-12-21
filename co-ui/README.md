@@ -32,3 +32,14 @@ python3 -m http.server 8080
 ## Privacy
 
 Never commit real personal claim data, employer legal names, DBAs, Employer Account / Unit IDs, or identity documents into this repository. Demo fields use obvious placeholders (e.g. Alex Example / `DEMO-2026-00`; employer Example Staffing Partners LLC / `DEMO-EMP-0000`).
+
+## Private claimant workspace
+
+The page includes an optional browser-local workspace for a neutral claim-status snapshot, follow-up reminders, and a weekly payment-request log. It supports JSON export and clearing the workspace.
+
+- Data is stored in this browser profile with `localStorage`; it is not transmitted to CDLE or a project server.
+- The workspace deliberately avoids collecting names, claim numbers, SSNs, passwords, employer details, or uploaded documents.
+- Browser-local storage is not encrypted and may be visible to anyone using the same browser profile. Do not treat it as a secure vault.
+- Exported JSON files may contain private notes; store and share them carefully.
+- The workspace is a personal organizer only. It does not verify a payment request, determine eligibility, file an appeal, or communicate with MyUI+.
+
