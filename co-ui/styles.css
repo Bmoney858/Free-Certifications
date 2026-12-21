@@ -867,3 +867,24 @@ a:hover {
 .hold-progress-row input{width:1.15rem;height:1.15rem;margin-top:.2rem;accent-color:var(--pine-mid)}
 .hold-progress-row:has(input:checked) span{text-decoration:line-through;text-decoration-thickness:1px;color:var(--muted)}
 #hold-reset{margin:.5rem 0}
+
+
+/* Keep every Program Integrity panel on the same content grid. */
+.section--tint#hold-center > .section__intro,
+.section--tint#hold-center > .hold-center__notice,
+.section--tint#hold-center > .hold-center__chooser,
+.section--tint#hold-center > .hold-center__result,
+.section--tint#hold-center > .hold-center__progress {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: var(--max);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+.section--tint#hold-center > .hold-center__notice { margin-top: 1.25rem; }
+.section--tint#hold-center > .hold-center__chooser { margin-top: 1.5rem; }
+.section--tint#hold-center > .hold-center__result { margin-top: 1.5rem; }
+.section--tint#hold-center > .hold-center__progress { margin-top: 2rem; }
+.workspace-feedback:empty { display: none; }
