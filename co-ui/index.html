@@ -35,6 +35,8 @@
       <a class="brand" href="#top">CO UI Companion</a>
       <nav class="nav" aria-label="Primary">
         <a href="#overview">Overview</a>
+        <a href="#workspace">My workspace</a>
+        <a href="#hold-center">Program Integrity</a>
         <a href="#weekly">Weekly</a>
         <a href="#documents">Documents</a>
         <a href="#paths">Issues &amp; appeals</a>
@@ -166,6 +168,107 @@
         ·
         <a class="text-link" href="#path-a">Path A — clear Pending while Active</a>
       </p>
+    </section>
+
+    <section id="workspace" class="section" aria-labelledby="workspace-title">
+      <div class="section__intro">
+        <p class="eyebrow">Private claimant workspace</p>
+        <h2 id="workspace-title">Your claim action plan</h2>
+        <p>Track broad status, follow-up dates, and weekly payment requests on this device. Do not enter names, claim numbers, Social Security numbers, employer details, passwords, or document contents.</p>
+      </div>
+      <div class="workspace-notice" role="note"><strong>Privacy:</strong> Workspace entries are saved in this browser only using local storage. They are not sent to CDLE or a server. Anyone with access to this browser profile may be able to view them. Use neutral labels only.</div>
+      <div class="workspace-grid">
+        <article class="workspace-panel">
+          <h3>Claim status snapshot</h3>
+          <label class="workspace-field">Monetary claim status
+            <select id="ws-monetary"><option value="">Not set</option><option>Active</option><option>Inactive</option><option>Pending</option><option>Unknown</option></select>
+          </label>
+          <label class="workspace-field">Eligibility / issue status
+            <select id="ws-issue"><option value="">Not set</option><option>Pending</option><option>Approved</option><option>Denied</option><option>Appeal filed</option><option>Unknown</option></select>
+          </label>
+          <label class="workspace-field">Payment status
+            <select id="ws-payment"><option value="">Not set</option><option>Pending</option><option>Paid</option><option>On hold</option><option>Not requested</option><option>Unknown</option></select>
+          </label>
+          <label class="workspace-field">Last official account check
+            <input id="ws-checked" type="date" />
+          </label>
+          <button class="btn btn--primary" id="ws-save" type="button">Save status snapshot</button>
+          <p id="ws-save-status" class="workspace-feedback" role="status" aria-live="polite"></p>
+        </article>
+        <article class="workspace-panel">
+          <h3>Next follow-up</h3>
+          <label class="workspace-field">Reminder date
+            <input id="ws-reminder-date" type="date" />
+          </label>
+          <label class="workspace-field">Neutral reminder note
+            <input id="ws-reminder-note" type="text" maxlength="90" placeholder="e.g. Check MyUI+ inbox" />
+          </label>
+          <button class="btn btn--primary" id="ws-reminder-save" type="button">Save reminder</button>
+          <p id="ws-reminder-feedback" class="workspace-feedback" role="status" aria-live="polite"></p>
+          <ul id="ws-reminders" class="workspace-reminders"></ul>
+        </article>
+      </div>
+      <article class="workspace-panel workspace-weekly">
+        <h3>Payment request log</h3>
+        <p>Record whether you requested payment for a week. This is a personal reminder only—not proof of submission or eligibility.</p>
+        <form id="ws-week-form" class="workspace-week-form">
+          <label class="workspace-field">Week ending <input id="ws-week-ending" type="date" required /></label>
+          <label class="workspace-field">Request status
+            <select id="ws-week-status"><option>Requested</option><option>Pending</option><option>Paid</option><option>Not requested</option></select>
+          </label>
+          <button class="btn btn--primary" type="submit">Add week</button>
+        </form>
+        <p id="ws-week-feedback" class="workspace-feedback" role="status" aria-live="polite"></p>
+        <div class="workspace-table-wrap"><table class="workspace-table"><thead><tr><th>Week ending</th><th>Personal log status</th><th>Action</th></tr></thead><tbody id="ws-weeks"><tr><td colspan="3">No weeks logged yet.</td></tr></tbody></table></div>
+      </article>
+      <div class="workspace-actions">
+        <button class="btn btn--ghost" id="ws-export" type="button">Export my workspace JSON</button>
+        <button class="btn btn--ghost" id="ws-clear" type="button">Clear this device's workspace</button>
+      </div>
+      <p class="workspace-footnote">For official claim status, notices, document uploads, payment requests, and appeals, use <a href="https://cdle.colorado.gov/ui/claimants/myui" rel="noopener noreferrer" target="_blank">MyUI+</a>. This workspace does not connect to your account.</p>
+    </section>
+
+    <section id="hold-center" class="section section--tint" aria-labelledby="hold-center-title">
+      <div class="section__intro">
+        <p class="eyebrow">Guided issue workflow</p>
+        <h2 id="hold-center-title">Program Integrity &amp; payment hold center</h2>
+        <p>Choose the situation that most closely matches the latest notice or status shown in MyUI+. This guide helps organize next steps; it cannot see your account, verify documents, remove a hold, or determine eligibility.</p>
+      </div>
+      <div class="hold-center__notice" role="note"><strong>Start with the latest official notice.</strong> Follow the specific instructions and deadline shown in MyUI+ or the mailed determination. Do not rely on a general checklist if your notice says something different. Keep requesting payment for each week you may be eligible, following CDLE instructions.</div>
+      <div class="hold-center__chooser">
+        <label class="workspace-field" for="hold-scenario">Which situation matches your claim right now?
+          <select id="hold-scenario">
+            <option value="not-submitted">I have a Program Integrity / identity request and have not submitted everything yet</option>
+            <option value="submitted-pending">I submitted the requested documents, but the issue still says Pending</option>
+            <option value="verified-held">Identity verification appears complete, but payments remain on hold</option>
+            <option value="multiple-issues">I have more than one Pending issue (for example, identity and separation)</option>
+            <option value="determination">I received a determination I disagree with, or an appeal deadline is approaching</option>
+          </select>
+        </label>
+      </div>
+      <article class="hold-center__result" aria-live="polite" aria-atomic="true">
+        <p class="eyebrow" id="hold-stage-label">Your next steps</p>
+        <h3 id="hold-stage-title">Prepare and submit the requested information</h3>
+        <p id="hold-stage-summary">Use the exact request in MyUI+ to identify what is missing and how CDLE wants it submitted.</p>
+        <ol id="hold-task-list" class="hold-task-list"></ol>
+        <div class="hold-center__links">
+          <a class="btn btn--primary" href="https://cdle.colorado.gov/ui/claimants/myui" rel="noopener noreferrer" target="_blank">Open MyUI+</a>
+          <a class="text-link" href="https://cdle.colorado.gov/ui/claimants/program-integrity-pi-holds" rel="noopener noreferrer" target="_blank">CDLE: Program Integrity holds</a>
+          <a class="text-link" href="https://cdle.colorado.gov/ui/claimants/start-a-claim/idme" rel="noopener noreferrer" target="_blank">CDLE: ID.me guidance</a>
+          <a class="text-link" href="https://cdle.colorado.gov/ui/claimants/claimant-guide/claimant-appeal-rights" rel="noopener noreferrer" target="_blank">CDLE: Appeal rights</a>
+        </div>
+        <p class="hold-center__caution" id="hold-stage-caution">Never email identity documents or enter sensitive identifiers into this companion. Use only the official submission method named by CDLE.</p>
+      </article>
+      <div class="hold-center__progress">
+        <div class="hold-center__progress-head">
+          <h3>My private follow-up checklist</h3>
+          <span id="hold-progress-count" class="workspace-feedback">0 of 0 complete</span>
+        </div>
+        <div id="hold-progress-list" class="hold-progress-list"></div>
+        <button class="btn btn--ghost" id="hold-reset" type="button">Reset this scenario checklist</button>
+        <p id="hold-storage-status" class="workspace-feedback" role="status" aria-live="polite"></p>
+        <p class="workspace-footnote">Checklist progress is saved only in this browser profile. It is not submitted to CDLE and is not proof that a task was completed or received.</p>
+      </div>
     </section>
 
     <section id="weekly" class="section section--tint" aria-labelledby="weekly-title">
@@ -767,5 +870,7 @@
   </footer>
 
   <script src="app.js"></script>
+  <script src="workspace.js"></script>
+  <script src="hold-center.js"></script>
 </body>
 </html>
