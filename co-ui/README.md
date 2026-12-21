@@ -51,3 +51,24 @@ The guided workflow offers five generalized paths: preparing an initial identity
 - Instructions are intentionally general. Claimants must follow the exact instructions and deadlines in their own MyUI+ messages or mailed determinations.
 - Official links point to CDLE / MyUI+ resources. This tool cannot view a claim, confirm document receipt, remove a hold, file an appeal, or determine eligibility.
 - Do not enter claim numbers, SSNs, employer names, identity details, or document contents. The checklist is not a secure document vault.
+
+## Legal authority and source hierarchy
+
+The claimant-facing page includes a **Legal authority & official source library**. It separates:
+
+1. **Primary legal authority:** Colorado Revised Statutes, especially C.R.S. §§ 8-74-103 and 8-74-106, and the adopted unemployment regulations at 7 CCR 1101-2 (including Parts 11.2 and 12).
+2. **Official agency procedure:** CDLE pages for filing appeals, appeal FAQs, Program Integrity holds, hearing-officer appeals, and ICAO.
+3. **Secondary research:** third-party statute reproductions or commentary, which must never override current statutes, adopted rules, or the claimant's actual notice.
+
+Official starting points:
+- [Colorado Revised Statutes — Office of Legislative Legal Services](https://content.leg.colorado.gov/agencies/office-legislative-legal-services/colorado-revised-statutes)
+- [Official 7 CCR 1101-2 rule publication — Colorado Secretary of State](https://www.coloradosos.gov/CCR/GenerateRulePdf.do?ruleVersionId=11805)
+- [CDLE: Submit an Appeal](https://cdle.colorado.gov/unemployment/appeals/submit-an-appeal)
+- [CDLE: Appeals FAQs](https://cdle.colorado.gov/unemployment/appeals/appeals-faqs)
+- [CDLE: Program Integrity holds](https://cdle.colorado.gov/unemployment/program-integrity-pi-holds)
+- [CDLE: Appeal a Hearing Officer's Decision](https://cdle.colorado.gov/unemployment/appeals/appeal-a-hearing-officers-decision)
+- [Industrial Claim Appeals Office](https://cdle.colorado.gov/icaowc)
+
+**Safeguard:** A Program Integrity hold is not automatically an appealable Notice of Determination. Do not infer an appeal deadline from a hold status alone. Identify the exact notice and follow its appeal-rights section; record its issue and mailing/transmission date. The usual 20-calendar-day period is stated in statute and CDLE guidance, but case-specific notice language and current law must be checked.
+
+**Currency:** The UI page records a source review date of December 20, 2026. Statutes and rules can change; re-check the official current C.R.S. edition, Secretary of State rule publication, and CDLE instructions before using a legal proposition or deadline. This is an informational organizer, not legal advice or a substitute for a lawyer or CDLE determination.
