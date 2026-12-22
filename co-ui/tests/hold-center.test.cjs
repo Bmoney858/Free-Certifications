@@ -77,3 +77,28 @@ test("switching to a determination preserves appeal guidance and persists select
   assert.match(f.node("hold-stage-title").textContent, /appeal deadline/i);
   assert.equal(JSON.parse(f.stored.get(key)).selected, "determination");
 });
+
+test("an array saved instead of a workspace is repaired when the next task is checked", async () => {
+  const f = fixture([]);
+  const first = f.node("hold-progress-list").children[0].children[0];
+  first.checked = true;
+  await first.handlers.change();
+  const saved = JSON.parse(f.stored.get(key));
+  assert.equal(Array.isArray(saved), false);
+  assert.deepEqual(saved["pending-no-notice"], [0]);
+  const reloaded = fixture(saved);
+  assert.equal(reloaded.node("hold-progress-list").children[0].children[0].checked, true);
+});
+
+test("invalid saved scenario names fall back to the default without losing valid progress", () => {
+  const f = fixture({selected: "constructor", "pending-no-notice": [0]});
+  assert.equal(f.node("hold-scenario").value, "pending-no-notice");
+  assert.equal(f.node("hold-progress-list").children[0].children[0].checked, true);
+});
+
+test("duplicate and invalid stored task indices cannot inflate the progress count", () => {
+  const f = fixture({selected: "multiple-issues", "multiple-issues": [0, 0, 2, -1, 99, "3"]});
+  assert.equal(f.node("hold-progress-count").textContent, "2 of 8 complete");
+  assert.equal(f.node("hold-progress-list").children[0].children[0].checked, true);
+  assert.equal(f.node("hold-progress-list").children[2].children[0].checked, true);
+});

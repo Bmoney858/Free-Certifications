@@ -11,29 +11,40 @@
     "determination":{title:"Protect the appeal deadline shown on the determination",summary:"A determination is different from a pending review. Read the entire notice and use the appeal instructions and deadline printed on that notice.",caution:"Appeal deadlines and filing instructions depend on the notice and applicable rules. Do not rely on a generic date calculator here; use the deadline and filing method in the official determination and seek qualified help promptly if unclear.",tasks:["Read the entire determination, including the issue decided, reasons, effective date, and appeal instructions.","Find the exact appeal deadline and permitted filing methods stated in the notice; calendar the deadline immediately.","If you disagree, prepare a concise explanation of which finding you dispute and why, supported by relevant documents or records.","Follow the determination's instructions to file the appeal through the official CDLE process and keep proof of filing.","Watch MyUI+ and your mail for hearing notices, evidence instructions, and additional deadlines.","Organize relevant records and a timeline privately; do not upload or store sensitive documents in this companion.","Continue weekly payment requests as directed while the appeal is pending."]}
   };
   const $=id=>document.getElementById(id),empty=()=>({selected:DEFAULT_SCENARIO});
-  const read=()=>{try{const v=JSON.parse(localStorage.getItem(STORAGE_KEY)||"null");return v&&typeof v==="object"?v:empty();}catch{return empty();}};
+  const scenarioId=id=>typeof id==="string"&&Object.hasOwn(scenarios,id)?id:DEFAULT_SCENARIO;
+  const checkedFor=(data,id)=>{
+    const key=scenarioId(id),total=scenarios[key].tasks.length;
+    const values=Object.hasOwn(data,key)&&Array.isArray(data[key])?data[key]:[];
+    return [...new Set(values.filter(i=>Number.isInteger(i)&&i>=0&&i<total))].sort((a,b)=>a-b);
+  };
+  const read=()=>{try{
+    const v=JSON.parse(localStorage.getItem(STORAGE_KEY)||"null");
+    if(!v||typeof v!=="object"||Array.isArray(v))return empty();
+    const normalized={...v,selected:scenarioId(v.selected)};
+    for(const id of Object.keys(scenarios))if(Object.hasOwn(v,id))normalized[id]=checkedFor(v,id);
+    return normalized;
+  }catch{return empty();}};
   let saved=read();
   const select=$("hold-scenario"),tasks=$("hold-task-list"),progress=$("hold-progress-list"),feedback=$("hold-storage-status");
   if(!select||!tasks||!progress)return;
   const announce=message=>{if(feedback)feedback.textContent=message;};
-  const checkedFor=(data,id)=>Array.isArray(data[id])?data[id]:[];
   const update=async mutate=>{
     const apply=()=>{const latest=read();mutate(latest);try{localStorage.setItem(STORAGE_KEY,JSON.stringify(latest));saved=latest;return true;}catch{return false;}};
     try{if(navigator.locks?.request)return await navigator.locks.request(STORAGE_KEY,{mode:"exclusive"},apply);
       const before=localStorage.getItem(STORAGE_KEY),latest=read();mutate(latest);if(localStorage.getItem(STORAGE_KEY)!==before)return false;localStorage.setItem(STORAGE_KEY,JSON.stringify(latest));saved=latest;return true;
     }catch{return false;}
   };
-  const renderCount=()=>{const id=select.value,total=(scenarios[id]||scenarios[DEFAULT_SCENARIO]).tasks.length,count=checkedFor(saved,id).filter(i=>Number.isInteger(i)&&i>=0&&i<total).length;$("hold-progress-count").textContent=count+" of "+total+" complete";};
+  const renderCount=()=>{const id=scenarioId(select.value),total=scenarios[id].tasks.length,count=checkedFor(saved,id).length;$("hold-progress-count").textContent=count+" of "+total+" complete";};
   const render=()=>{
-    const id=select.value,scenario=scenarios[id]||scenarios[DEFAULT_SCENARIO],checked=checkedFor(saved,id);
+    const id=scenarioId(select.value),scenario=scenarios[id],checked=checkedFor(saved,id);
     $("hold-stage-title").textContent=scenario.title;$("hold-stage-summary").textContent=scenario.summary;$("hold-stage-caution").textContent=scenario.caution;
     tasks.replaceChildren();scenario.tasks.forEach(task=>{const li=document.createElement("li");li.textContent=task;tasks.append(li);});
     progress.replaceChildren();scenario.tasks.forEach((task,index)=>{const label=document.createElement("label");label.className="hold-progress-row";const input=document.createElement("input");input.type="checkbox";input.checked=checked.includes(index);input.addEventListener("change",async()=>{const checkedNow=input.checked;const ok=await update(data=>{const next=new Set(checkedFor(data,id));checkedNow?next.add(index):next.delete(index);data[id]=Array.from(next).sort((a,b)=>a-b);});if(ok){announce("Checklist progress saved on this device.");renderCount();}else{input.checked=!checkedNow;announce("Could not save checklist progress. The stored value was not changed; retry.");}});const span=document.createElement("span");span.textContent=task;label.append(input,span);progress.append(label);});
     renderCount();
   };
-  select.addEventListener("change",async()=>{const choice=select.value,ok=await update(data=>{data.selected=choice;});if(ok){render();announce("Scenario selection saved.");}else{select.value=scenarios[saved.selected]?saved.selected:DEFAULT_SCENARIO;announce("Could not save the scenario selection. Please retry.");}});
-  $("hold-reset")?.addEventListener("click",async()=>{if(!window.confirm("Reset the checklist for this scenario on this device?"))return;const id=select.value,ok=await update(data=>{data[id]=[];});if(ok){render();announce("This scenario checklist was reset and saved.");}else announce("Could not reset the checklist. Stored progress was not changed.");});
-  select.value=scenarios[saved.selected]?saved.selected:DEFAULT_SCENARIO;
-  window.addEventListener("storage",event=>{if(event.key!==STORAGE_KEY)return;saved=read();select.value=scenarios[saved.selected]?saved.selected:DEFAULT_SCENARIO;render();announce("Workspace updated from another tab.");});
+  select.addEventListener("change",async()=>{const choice=scenarioId(select.value),ok=await update(data=>{data.selected=choice;});if(ok){select.value=choice;render();announce("Scenario selection saved.");}else{select.value=scenarioId(saved.selected);announce("Could not save the scenario selection. Please retry.");}});
+  $("hold-reset")?.addEventListener("click",async()=>{if(!window.confirm("Reset the checklist for this scenario on this device?"))return;const id=scenarioId(select.value),ok=await update(data=>{data[id]=[];});if(ok){render();announce("This scenario checklist was reset and saved.");}else announce("Could not reset the checklist. Stored progress was not changed.");});
+  select.value=scenarioId(saved.selected);
+  window.addEventListener("storage",event=>{if(event.key!==STORAGE_KEY)return;saved=read();select.value=scenarioId(saved.selected);render();announce("Workspace updated from another tab.");});
   render();
 })();
