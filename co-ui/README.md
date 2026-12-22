@@ -20,6 +20,10 @@ python3 -m http.server 8080
 - **Other Colorado & federal benefits** — `#benefits` with a **Cash & tax help** block first (MyUI+, PEAK, Colorado Works / CDHS cash, federal & Colorado EITC, CTC, IRS Free File / VITA, SSI/SSDI, LEAP, CERA, 2-1-1) plus food/health supports (SNAP, Health First Colorado, WIC, CCCAP, Benefits.gov). Outbound-only; this companion does **not** send money, file applications, or check eligibility.
 - Curated free certifications useful for job seekers
 
+## CDLE administrative pathway
+
+See [admin-pathway.md](admin-pathway.md) for the auditable sequence covering PI identity-hold resolution, initial appeals, hearing preparation, ICAO review, decision implementation, official contacts, and status-evidence rules. The PI hold and appeal are separate tracks; only CDLE decision-makers can change official statuses.
+
 ## What this is not
 
 - Not affiliated with the State of Colorado or CDLE
