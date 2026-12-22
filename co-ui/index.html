@@ -235,10 +235,11 @@
         <h2 id="hold-center-title">Program Integrity &amp; payment hold center</h2>
         <p>Choose the situation that most closely matches the latest notice or status shown in MyUI+. This guide helps organize next steps; it cannot see your account, verify documents, remove a hold, or determine eligibility.</p>
       </div>
-      <div class="hold-center__notice" role="note"><strong>Start with the latest official notice.</strong> Follow the specific instructions and deadline shown in MyUI+ or the mailed determination. Do not rely on a general checklist if your notice says something different. Keep requesting payment for each week you may be eligible, following CDLE instructions.</div>
+      <div class="hold-center__notice" role="note"><strong>Start with the actual issue status.</strong> Check MyUI+ for requests and deadlines even if no determination has arrived. Follow the specific instructions in any official notice rather than relying on a general checklist. Keep requesting payment for each week you may be eligible, following CDLE instructions.</div>
       <div class="hold-center__chooser">
         <label class="workspace-field" for="hold-scenario">Which situation matches your claim right now?
           <select id="hold-scenario">
+            <option value="pending-no-notice">I have a pending issue or payment hold, but no determination or notice yet</option>
             <option value="not-submitted">I have a Program Integrity / identity request and have not submitted everything yet</option>
             <option value="submitted-pending">I submitted the requested documents, but the issue still says Pending</option>
             <option value="verified-held">Identity verification appears complete, but payments remain on hold</option>
@@ -249,16 +250,17 @@
       </div>
       <article class="hold-center__result" aria-live="polite" aria-atomic="true">
         <p class="eyebrow" id="hold-stage-label">Your next steps</p>
-        <h3 id="hold-stage-title">Prepare and submit the requested information</h3>
-        <p id="hold-stage-summary">Use the exact request in MyUI+ to identify what is missing and how CDLE wants it submitted.</p>
+        <h3 id="hold-stage-title">Investigate a pending issue before a determination</h3>
+        <p id="hold-stage-summary">A pending issue or payment hold can be investigated even when no determination or notice is available. Start with the actual portal status.</p>
         <ol id="hold-task-list" class="hold-task-list"></ol>
         <div class="hold-center__links">
           <a class="btn btn--primary" href="https://cdle.colorado.gov/ui/claimants/myui" rel="noopener noreferrer" target="_blank">Open MyUI+</a>
+          <a class="text-link" href="https://cdle.colorado.gov/unemployment/contact-us" rel="noopener noreferrer" target="_blank">CDLE: Claimant contact</a>
           <a class="text-link" href="https://cdle.colorado.gov/ui/claimants/program-integrity-pi-holds" rel="noopener noreferrer" target="_blank">CDLE: Program Integrity holds</a>
           <a class="text-link" href="https://cdle.colorado.gov/ui/claimants/start-a-claim/idme" rel="noopener noreferrer" target="_blank">CDLE: ID.me guidance</a>
           <a class="text-link" href="https://cdle.colorado.gov/ui/claimants/claimant-guide/claimant-appeal-rights" rel="noopener noreferrer" target="_blank">CDLE: Appeal rights</a>
         </div>
-        <p class="hold-center__caution" id="hold-stage-caution">Never email identity documents or enter sensitive identifiers into this companion. Use only the official submission method named by CDLE.</p>
+        <p class="hold-center__caution" id="hold-stage-caution">Only CDLE can resolve a hold or determine eligibility. Do not assume payment is owed or enter personal identifiers into this companion.</p>
       </article>
       <div class="hold-center__progress">
         <div class="hold-center__progress-head">

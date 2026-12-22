@@ -45,12 +45,14 @@ The page includes an optional browser-local workspace for a neutral claim-status
 
 ## Program Integrity & payment hold center
 
-The guided workflow offers five generalized paths: preparing an initial identity / Program Integrity response, following up after submission, checking a remaining payment hold after verification, separating multiple pending issues, and responding to a determination or appeal notice.
+The guided workflow offers six generalized paths: investigating a pending issue or hold before receiving a determination or notice (the default for new users), preparing an initial identity / Program Integrity response, following up after submission, checking a remaining payment hold after verification, separating multiple pending issues, and responding to a determination or appeal notice.
 
-- Scenarios are selected locally; checklist progress is stored in this browser profile only.
+- Scenarios are selected locally; checklist progress is stored in this browser profile only. Existing saved selections and scenario-specific progress are preserved.
 - Instructions are intentionally general. Claimants must follow the exact instructions and deadlines in their own MyUI+ messages or mailed determinations.
 - Official links point to CDLE / MyUI+ resources. This tool cannot view a claim, confirm document receipt, remove a hold, file an appeal, or determine eligibility.
 - Do not enter claim numbers, SSNs, employer names, identity details, or document contents. The checklist is not a secure document vault.
+
+Run the hold-center regression tests from the repository root: `node --test co-ui/tests/hold-center.test.cjs`.
 
 ## Legal authority and source hierarchy
 
